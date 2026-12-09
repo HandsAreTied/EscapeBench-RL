@@ -2,6 +2,31 @@
 
 **언어 모델에게 방탈출 능력을 가르칠 수 있을까?**
 
+## 빠른 실행과 결과 확인
+
+결과 확인 코드
+
+```bash
+python --version
+git clone --recurse-submodules https://github.com/HandsAreTied/EscapeBench-RL.git "<프로젝트폴더>"
+cd "<프로젝트폴더>"
+
+python -m venv "<환경이름>"
+source "<환경이름>/bin/activate"
+pip install PyYAML==6.0.1
+
+python scripts/replay_cpu.py --method baseline --game game2-1-easy --seed 1601 --check
+python scripts/replay_cpu.py --method ppo --game game2-1-easy --seed 1601 --check
+python scripts/replay_cpu.py --method sft --game game2-1-easy --seed 1601 --check
+python scripts/replay_cpu.py --method gail --game game2-1-easy --seed 1601 --check
+
+python scripts/summarize_results.py
+```
+
+각 재생 명령에서 `FULL replay PASS`를 확인하고, 마지막 명령이 출력하는 환경별 결과표를 비교한다. `PASS`는 저장된 기록과 재생 결과가 일치한다는 뜻이며, 탈출 성공 여부는 `escaped`로 표시한다.
+
+[PPT 보고서](reports/The_Great_Escape.pptx) | [PDF 보기](reports/The_Great_Escape.pdf) | [모델이 새 행동을 생성하는 평가 방법](#학습-모델-평가)
+
 ## 프로젝트 소개
 
 The Great Escape는 EscapeBench에서 Qwen3.5-9B의 방탈출 능력을 Reinforcement Learning과 Imitation Learning으로 개선할 수 있는지 확인하는 프로젝트다. 방탈출 환경의 State, Action, Reward를 정의하고 원본 모델과 PPO, SFT, SFT+GAIL-PPO의 탈출 성과를 비교한다.
@@ -36,7 +61,7 @@ Agent는 현재 장면과 가진 도구를 확인한 뒤 Plan과 Action을 출�
 python --version
 ```
 
-프로젝트와 EscapeBench의 방탈출 실행 코드, 시나리오와 힌트 데이터를 함께 내려받는다. `<프로젝트폴더>`는 저장할 폴더 이름이나 경로로 바꾼다.
+프로젝트와 EscapeBench의 방탈출 실행 코드, 시나리오와 힌트 데이터를 함께 내려받는다. `<프로젝트폴더>`는 저장할 폴더 이름이나 경로로 바꾼다. 위의 빠른 실행에서 이미 내려받았다면 같은 프로젝트 폴더를 사용한다.
 
 ```bash
 git clone --recurse-submodules https://github.com/HandsAreTied/EscapeBench-RL.git "<프로젝트폴더>"

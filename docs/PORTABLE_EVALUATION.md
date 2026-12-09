@@ -67,7 +67,7 @@ CUDA_VISIBLE_DEVICES='' python -m unittest discover -s tests -p test_portable_ev
 - EscapeBench commit `2d42347446a8e9ed4f058fa415d40afa194166a5`의 `src/env/*.py`, 세 평가 YAML, `data/reference/key_log_1-1.txt`, `key_log_2-1.txt`, `key_log_3-2.txt`. reference 파일은 평가 환경의 힌트 자료이며 SFT/GAIL Expert 학습 데이터가 아니다. 정확한13개 파일과 SHA-256은 `configs/evaluation_report.json`의 `environment_sha256`에 있다.
 - 위 환경 파일이 이미 포함된 외부 편집용 ZIP을 사용하는 경우 Git submodule 초기화는 생략할 수 있다. Git clone으로 받은 저장소라면 README의 submodule 명령을 실행한다.
 
-학습 상태, 과거 실험 폴더, 원본 Qwen 이외의 모델, API 키는 필요 없다. 모델 다운로드 주소는 아직 확정되지 않았다.
+PPO, SFT, SFT + GAIL-PPO의 학습된 Adapter는 [학습 모델 다운로드](https://drive.google.com/file/d/1GCgFmdzUoExhkNK4PVwuGNj8cqY4y5To/view?usp=drive_link)에서 `escape_models.zip`으로 제공한다. 압축 해제와 기반 모델 준비, 평가 명령은 [README](../README.md#학습-모델-평가)를 따른다.
 
 ## 압축 파일
 
