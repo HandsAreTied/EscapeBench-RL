@@ -2,8 +2,8 @@
   "title": "The Great Escape",
   "author": "20210024 김재현",
   "slides": 17,
-  "main_slides": 14,
-  "appendix_slides": 3,
+  "main_slides": 15,
+  "appendix_slides": 2,
   "data_trajectories": 48,
   "data_actions": 89109,
   "font": {
@@ -17,15 +17,16 @@
     "package_integrity": "pass",
     "layout": "pass",
     "native_charts": 7,
-    "native_tables": 8,
+    "native_tables": 6,
     "embedded_chart_workbooks": 7,
     "powerpoint_opened_slides": 17,
     "powerpoint_rendered_slides": 17,
     "pdf_pages": 17,
-    "manual_visual_review": "Typography and text fit on GAIL slide inspected in PowerPoint render; all 17 previews regenerated.",
+    "manual_visual_review": "User-edited layout reviewed in PowerPoint. Final slide 5 typo correction verified.",
     "model_download_hyperlink_in_pptx_and_pdf": true,
-    "latest_edit_scope": "GAIL slide typography aligned to PPO: definitions 14pt, body 22pt, step headings 23pt; all text and other slides preserved.",
-    "full_deck_revalidation": "Existing charts and embedded workbooks preserved byte for byte; existing cache findings not repaired."
+    "latest_edit_scope": "User-edited final PPT preserved byte-for-byte. PDF, 17 previews and extracted slide text synchronized; report README appendix count corrected.",
+    "full_deck_revalidation": "Final user-saved PPT package read successfully; 17 slides rendered by PowerPoint, 17 PDF pages and submission hyperlinks verified.",
+    "heading_preservation_exception": null
   },
   "preview_note": "PDF and previews exported from the final PPTX bytes using installed Microsoft PowerPoint.",
   "source_files": {
@@ -38,9 +39,9 @@
     "C:/Users/jhkim/Downloads/2412.13549v2.pdf": "1c2965ec0e73e0684f0fa19094b5d679d7daa7d713d303dcba2073c85189f598"
   },
   "files": {
-    "The_Great_Escape.pptx": "d0098f4800d46c4c65da9dae631e722e74ac1803224fb54b5f481e9ce2ac6c03",
-    "The_Great_Escape.pdf": "5fdcd6df3f344b956c7bb609acffba609e0ce23f4a85a657e3b8687cdc6c40ff",
-    "slide_content.json": "a70e3d1a620c9fbe5d81158fb9b71a0744645b765551cb82558cf6f274934f25"
+    "The_Great_Escape.pptx": "3f756a1a99eb487c7650793ab130d7123e6a38cc8faef12938d0284041a090c3",
+    "The_Great_Escape.pdf": "69150ae76cdc6ee7e341e290abf01c96c879c6c44d9b26c17cc19c55ad7952cc",
+    "slide_content.json": "4043f99967cd4a022f1043a888c3293e4a6967367aec66702e618d9fab5fd6a2"
   },
   "table_style": "booktabs: black text, no shading or vertical rules, top/header/bottom horizontal rules",
   "chapters": [
@@ -52,23 +53,30 @@
       ]
     },
     {
-      "title": "2. 평가 결과와 해석",
+      "title": "2. 실험 결과",
       "slides": [
         8,
-        12
+        11
       ]
     },
     {
-      "title": "3. 개선 방향과 결론",
+      "title": "3. 한계 분석",
       "slides": [
-        13,
-        14
+        12,
+        13
+      ]
+    },
+    {
+      "title": "4. 개선 방향 및 결론",
+      "slides": [
+        14,
+        15
       ]
     },
     {
       "title": "부록",
       "slides": [
-        15,
+        16,
         17
       ]
     }
@@ -122,7 +130,7 @@
         614,
         465
       ],
-      "slide": 11
+      "slide": 12
     },
     {
       "key": "gail",
@@ -139,8 +147,8 @@
   ],
   "formula_style": "Four distinct original lecture formula captures; repeated policy objectives consolidated on methods slide; project reward formulas retained",
   "table_korean_font": "Noto Sans KR",
-  "native_table_count": 8,
-  "cover_question": "학습한 Agent는 방탈출을 더 잘할 수 있을까?",
+  "native_table_count": 6,
+  "cover_question": "강화학습한 Agent는 방탈출을 더 잘할 수 있을까?",
   "paper_screenshot_sources": [
     {
       "asset": "escape_tool",
