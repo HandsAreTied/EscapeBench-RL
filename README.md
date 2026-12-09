@@ -36,10 +36,10 @@ Agent는 현재 장면과 가진 도구를 확인한 뒤 Plan과 Action을 출�
 python --version
 ```
 
-프로젝트와 EscapeBench의 방탈출 실행 코드, 시나리오와 힌트 데이터를 함께 내려받는다. `<저장소주소>`는 프로젝트의 GitHub 주소로, `<프로젝트폴더>`는 저장할 폴더 이름이나 경로로 바꾼다.
+프로젝트와 EscapeBench의 방탈출 실행 코드, 시나리오와 힌트 데이터를 함께 내려받는다. `<프로젝트폴더>`는 저장할 폴더 이름이나 경로로 바꾼다.
 
 ```bash
-git clone --recurse-submodules "<저장소주소>" "<프로젝트폴더>"
+git clone --recurse-submodules https://github.com/HandsAreTied/EscapeBench-RL.git "<프로젝트폴더>"
 cd "<프로젝트폴더>"
 ```
 
