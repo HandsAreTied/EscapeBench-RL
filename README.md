@@ -2,6 +2,8 @@
 
 **언어 모델에게 방탈출 능력을 가르칠 수 있을까?**
 
+**[학습 모델 다운로드 (escape_models.zip)](https://drive.google.com/file/d/1GCgFmdzUoExhkNK4PVwuGNj8cqY4y5To/view?usp=drive_link)**
+
 ## 빠른 실행과 결과 확인
 
 결과 확인 코드
