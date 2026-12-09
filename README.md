@@ -25,15 +25,16 @@ python scripts/replay_cpu.py --method gail --game game2-1-easy --seed 1601 --che
 python scripts/summarize_results.py
 ```
 
-각 재생 명령에서 `FULL replay PASS`를 확인하고, 마지막 명령이 출력하는 환경별 결과표를 비교한다. `PASS`는 저장된 기록과 재생 결과가 일치한다는 뜻이며, 탈출 성공 여부는 `escaped`로 표시한다.
+각각의 replay 명령에서 `FULL replay PASS`를 확인하고, 마지막 명령에서 출력하는 환경별 결과표를 비교하는 명령어이다. `PASS`는 저장된 기록과 재생 결과가 일치함을 뜻하며, 탈출 성공 여부는 `escaped`로 표시한다.
 
 [PPT 보고서](reports/The_Great_Escape.pptx) | [PDF 보기](reports/The_Great_Escape.pdf) | [모델이 새 행동을 생성하는 평가 방법](#학습-모델-평가)
 
 ## 프로젝트 소개
 
-The Great Escape는 EscapeBench에서 Qwen3.5-9B의 방탈출 능력을 Reinforcement Learning과 Imitation Learning으로 개선할 수 있는지 확인하는 프로젝트다. 방탈출 환경의 State, Action, Reward를 정의하고 원본 모델과 PPO, SFT, SFT+GAIL-PPO의 탈출 성과를 비교한다.
+The Great Escape는 EscapeBench에서 Qwen3.5-9B의 방탈출 능력을 Reinforcement Learning과 Imitation Learning으로 개선할 수 있는지 확인하는 프로젝트입니다. 방탈출 환경의 State, Action, Reward를 정의하고 원본 모델(Baseline)과 PPO, SFT, SFT + GAIL-PPO의 탈출 성과를 비교합니다.
 
-Agent는 현재 장면과 가진 도구를 확인한 뒤 Plan과 Action을 출력한다. 행동 결과와 메모를 참고하면서 단서를 모으고 퍼즐을 푼다.
+Agent는 현재 장면과 가진 도구를 확인한 뒤 Plan과 Action을 출력.
+행동 결과와 메모를 참고하면서 단서를 모으고 퍼즐을 해결.
 
 ### 실험 설정
 
@@ -55,15 +56,14 @@ Agent는 현재 장면과 가진 도구를 확인한 뒤 Plan과 Action을 출�
 
 모델을 평가하려면 모델 평가용 환경을, 저장된 기록을 재생하거나 직접 플레이하려면 기록 재생용 환경을 설치한다.
 
-아래 명령은 Linux 터미널 기준이다. Python 3.11과 Git을 준비한다.
-
-먼저, `python` 명령이 Python 3.11을 실행하는지 확인한다.
+Linux 터미널 기준입니다. Python 버전은 3.11입니다.
+아래 명령어로, Python 버전을 확인해주세요.
 
 ```bash
 python --version
 ```
 
-프로젝트와 EscapeBench의 방탈출 실행 코드, 시나리오와 힌트 데이터를 함께 내려받는다. `<프로젝트폴더>`는 저장할 폴더 이름이나 경로로 바꾼다. 위의 빠른 실행에서 이미 내려받았다면 같은 프로젝트 폴더를 사용한다.
+프로젝트와 EscapeBench의 방탈출 실행 코드, 시나리오와 힌트 데이터를 함께 내려받는다. `<프로젝트폴더>`는 저장할 폴더 이름이나 경로로 바꾼다. 위의 빠른 실행에서 이미 내려받았다면, 같은 프로젝트 폴더를 사용한다.
 
 ```bash
 git clone --recurse-submodules https://github.com/HandsAreTied/EscapeBench-RL.git "<프로젝트폴더>"
@@ -126,7 +126,7 @@ source <환경이름>/bin/activate
 
 **모델 준비**
 
-아래 `<...>` 표시는 꺾쇠까지 포함해 원하는 경로로 바꾼다. 다운로드와 평가 명령에는 같은 기반 모델 경로를 사용한다.
+아래 `<...>` 표시는 꺾쇠까지 포함해 원하는 경로로 바꿔주세요. 다운로드와 평가 명령에는 같은 기반 모델 경로를 사용합니다.
 
 | 입력 항목 | 지정할 값 |
 |---|---|
