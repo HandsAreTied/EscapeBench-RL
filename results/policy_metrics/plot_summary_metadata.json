@@ -1,0 +1,302 @@
+{
+  "source_sha256": "2125e0e04e4c63d9b286eb29bab8ea157a74fba4933012b3067fc17e3ff3389e",
+  "colors": {
+    "Baseline": "#297F86",
+    "PPO": "#8A639C",
+    "SFT": "#CA784E",
+    "SFT+GAIL-PPO": "#4F658A"
+  },
+  "band": "sample mean +/- 1 sample SD, clipped to physical bounds; not a confidence interval",
+  "terminal_handling": "individual traces end at termination; means retain terminal progress for escaped runs until action 2048",
+  "smoothing": "none; post-step interpolation",
+  "validation": [
+    {
+      "game": "game1-1-easy",
+      "policy": "Baseline",
+      "metric": "progress",
+      "final_mean": 97.5,
+      "final_sample_sd": 2.8867513459481287,
+      "n": 4
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "PPO",
+      "metric": "progress",
+      "final_mean": 89.375,
+      "final_sample_sd": 14.772581584363197,
+      "n": 4
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "SFT",
+      "metric": "progress",
+      "final_mean": 85.625,
+      "final_sample_sd": 12.970318680227818,
+      "n": 4
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "SFT+GAIL-PPO",
+      "metric": "progress",
+      "final_mean": 87.5,
+      "final_sample_sd": 6.123724356957945,
+      "n": 4
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "Baseline",
+      "metric": "progress",
+      "final_mean": 95.55555555555556,
+      "final_sample_sd": 7.481114769157095,
+      "n": 4
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "PPO",
+      "metric": "progress",
+      "final_mean": 95.0,
+      "final_sample_sd": 7.342306519110745,
+      "n": 4
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "SFT",
+      "metric": "progress",
+      "final_mean": 100.0,
+      "final_sample_sd": 0.0,
+      "n": 4
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "SFT+GAIL-PPO",
+      "metric": "progress",
+      "final_mean": 95.0,
+      "final_sample_sd": 7.114582486036498,
+      "n": 4
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "Baseline",
+      "metric": "progress",
+      "final_mean": 55.20833333333333,
+      "final_sample_sd": 9.081039465709738,
+      "n": 4
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "PPO",
+      "metric": "progress",
+      "final_mean": 44.27083333333333,
+      "final_sample_sd": 7.67824457899166,
+      "n": 4
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "SFT",
+      "metric": "progress",
+      "final_mean": 55.20833333333333,
+      "final_sample_sd": 10.416666666666664,
+      "n": 4
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "SFT+GAIL-PPO",
+      "metric": "progress",
+      "final_mean": 50.0,
+      "final_sample_sd": 12.0281306081172,
+      "n": 4
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "Baseline",
+      "metric": "tools",
+      "final_mean": 16,
+      "final_sample_sd": 0.0,
+      "n": 4
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "PPO",
+      "metric": "tools",
+      "final_mean": 15,
+      "final_sample_sd": 2.0,
+      "n": 4
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "SFT",
+      "metric": "tools",
+      "final_mean": 14.75,
+      "final_sample_sd": 1.8929694486000912,
+      "n": 4
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "SFT+GAIL-PPO",
+      "metric": "tools",
+      "final_mean": 15.5,
+      "final_sample_sd": 0.5773502691896257,
+      "n": 4
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "Baseline",
+      "metric": "tools",
+      "final_mean": 22,
+      "final_sample_sd": 1.4142135623730951,
+      "n": 4
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "PPO",
+      "metric": "tools",
+      "final_mean": 22,
+      "final_sample_sd": 1.4142135623730951,
+      "n": 4
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "SFT",
+      "metric": "tools",
+      "final_mean": 23,
+      "final_sample_sd": 0.0,
+      "n": 4
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "SFT+GAIL-PPO",
+      "metric": "tools",
+      "final_mean": 21.75,
+      "final_sample_sd": 1.2583057392117916,
+      "n": 4
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "Baseline",
+      "metric": "tools",
+      "final_mean": 12.25,
+      "final_sample_sd": 2.217355782608345,
+      "n": 4
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "PPO",
+      "metric": "tools",
+      "final_mean": 10,
+      "final_sample_sd": 2.160246899469287,
+      "n": 4
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "SFT",
+      "metric": "tools",
+      "final_mean": 12.25,
+      "final_sample_sd": 2.217355782608345,
+      "n": 4
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "SFT+GAIL-PPO",
+      "metric": "tools",
+      "final_mean": 11,
+      "final_sample_sd": 2.309401076758503,
+      "n": 4
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "Baseline",
+      "metric": "keys",
+      "final_mean": 23,
+      "final_sample_sd": 1.1547005383792515,
+      "n": 4
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "PPO",
+      "metric": "keys",
+      "final_mean": 20.75,
+      "final_sample_sd": 3.947573094109004,
+      "n": 4
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "SFT",
+      "metric": "keys",
+      "final_mean": 19.5,
+      "final_sample_sd": 3.3166247903554,
+      "n": 4
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "SFT+GAIL-PPO",
+      "metric": "keys",
+      "final_mean": 19.5,
+      "final_sample_sd": 1.9148542155126762,
+      "n": 4
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "Baseline",
+      "metric": "keys",
+      "final_mean": 21,
+      "final_sample_sd": 2.0,
+      "n": 4
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "PPO",
+      "metric": "keys",
+      "final_mean": 20.75,
+      "final_sample_sd": 1.8929694486000912,
+      "n": 4
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "SFT",
+      "metric": "keys",
+      "final_mean": 22,
+      "final_sample_sd": 0.0,
+      "n": 4
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "SFT+GAIL-PPO",
+      "metric": "keys",
+      "final_mean": 21,
+      "final_sample_sd": 2.0,
+      "n": 4
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "Baseline",
+      "metric": "keys",
+      "final_mean": 14.25,
+      "final_sample_sd": 2.3629078131263044,
+      "n": 4
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "PPO",
+      "metric": "keys",
+      "final_mean": 11.25,
+      "final_sample_sd": 1.707825127659933,
+      "n": 4
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "SFT",
+      "metric": "keys",
+      "final_mean": 14.25,
+      "final_sample_sd": 2.8722813232690143,
+      "n": 4
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "SFT+GAIL-PPO",
+      "metric": "keys",
+      "final_mean": 13,
+      "final_sample_sd": 3.4641016151377544,
+      "n": 4
+    }
+  ]
+}

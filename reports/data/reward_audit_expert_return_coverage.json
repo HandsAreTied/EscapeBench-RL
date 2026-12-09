@@ -1,0 +1,121 @@
+{
+  "expert": {
+    "game1-1-easy_A": {
+      "counts": {
+        "actions": 111,
+        "moves": 69,
+        "progress": 40,
+        "progress_seen_observation": 2,
+        "progress_seen_target": 3,
+        "progress_seen_both": 0,
+        "return_moves": 50
+      },
+      "return_examples": [
+        {
+          "turn": 3,
+          "source": "dining table close-up",
+          "destination": "dining room and kitchen"
+        },
+        {
+          "turn": 6,
+          "source": "cabinet above stove close-up",
+          "destination": "dining room and kitchen"
+        },
+        {
+          "turn": 9,
+          "source": "right cabinet close-up",
+          "destination": "dining room and kitchen"
+        }
+      ]
+    },
+    "game1-1-easy_B": {
+      "counts": {
+        "actions": 108,
+        "moves": 66,
+        "progress": 40,
+        "progress_seen_observation": 2,
+        "progress_seen_target": 3,
+        "progress_seen_both": 0,
+        "return_moves": 47
+      },
+      "return_examples": [
+        {
+          "turn": 3,
+          "source": "toolbox close-up",
+          "destination": "bedroom"
+        },
+        {
+          "turn": 5,
+          "source": "cardboard box close-up",
+          "destination": "bedroom"
+        },
+        {
+          "turn": 6,
+          "source": "bedroom",
+          "destination": "living room"
+        }
+      ]
+    },
+    "game2-1-easy_A": {
+      "counts": {
+        "actions": 81,
+        "moves": 36,
+        "progress": 44,
+        "progress_seen_observation": 0,
+        "progress_seen_target": 2,
+        "progress_seen_both": 0,
+        "return_moves": 25
+      },
+      "return_examples": [
+        {
+          "turn": 9,
+          "source": "cloakroom",
+          "destination": "apartment hallway"
+        },
+        {
+          "turn": 12,
+          "source": "hallway cabinet",
+          "destination": "apartment hallway"
+        },
+        {
+          "turn": 15,
+          "source": "world map",
+          "destination": "corridor"
+        }
+      ]
+    },
+    "game2-1-easy_B": {
+      "counts": {
+        "actions": 87,
+        "moves": 42,
+        "progress": 44,
+        "progress_seen_observation": 0,
+        "progress_seen_target": 2,
+        "progress_seen_both": 0,
+        "return_moves": 31
+      },
+      "return_examples": [
+        {
+          "turn": 6,
+          "source": "world map",
+          "destination": "corridor"
+        },
+        {
+          "turn": 11,
+          "source": "utility room 2",
+          "destination": "study room"
+        },
+        {
+          "turn": 15,
+          "source": "utility room",
+          "destination": "study room"
+        }
+      ]
+    }
+  },
+  "policy": {
+    "progress": 306,
+    "progress_seen_both": 51,
+    "negative_progress_seen_both": 43
+  }
+}

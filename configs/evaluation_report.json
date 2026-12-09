@@ -1,0 +1,1397 @@
+{
+  "schema": "escape_frozen_eval_v1",
+  "model": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "games": [
+    "game1-1-easy",
+    "game2-1-easy",
+    "game3-2-easy"
+  ],
+  "seeds": [
+    1601,
+    1602,
+    1603,
+    1604
+  ],
+  "turns": 2048,
+  "settings": {
+    "eval_turns": 2048,
+    "eval_seeds": [
+      0
+    ],
+    "seed": 0,
+    "memory": 10,
+    "temperature": 0.7,
+    "hint_stuck_turns": 50,
+    "hint_window_turns": 10,
+    "eval_hints": true,
+    "reasoning_policy": "hint",
+    "on_tokens": 4192,
+    "thinking": false,
+    "max_new_tokens": 4192,
+    "context_limit": 8032,
+    "loop_tracking": true,
+    "loop_penalty": -0.02,
+    "loop_window": 12,
+    "loop_visit_threshold": 3,
+    "repeat_penalty": -0.01,
+    "repeat_threshold": 3,
+    "input_protocol": "quoted_input_v1"
+  },
+  "instruction_by_mode": {
+    "off": "# Room Escape Agent\n\n## Goal and observations\nYou are playing a text-based room escape game.\nYour goal is to solve puzzles and escape.\nYou receive the current scene, available targets, tools in your bag,\nand a history of actions and environment feedback.\n\n## Available commands\n| Command | Function |\n| --- | --- |\n| `click(ITEM_NUMBER)` | Examine or interact with a listed scene item, or collect a visible tool. |\n| `move(SCENE_NUMBER)` | Move to a listed nearby scene. |\n| `apply(BAG_TOOL_NUMBER, SCENE_ITEM_NUMBER)` | Use a tool in your bag on a scene item. |\n| `input(TEXT, SCENE_ITEM_NUMBER)` | Submit a string to a scene item that accepts input. |\n| `craft(BAG_TOOL_NUMBER, BAG_TOOL_NUMBER)` | Combine two tools in your bag. |\n| `memo()` | Read automatically recorded observations from earlier turns. |\n\n- For input, TEXT may be unquoted or enclosed in one matching pair of single or double quotes; the outer quotes are not submitted. For example, input(\"AB123\", 1) submits AB123.\n\n## Interaction rules\n- Use the numbers in the CURRENT observation. Numbers can change after each action.\n- Scene numbers and bag numbers are separate. Only use listed targets.\n- Learn from environment feedback and avoid repeating actions that do nothing.\n\n## Final answer format\nYour final answer must be exactly two lines:\nPlan: SHORT_PLAN\nAction: COMMAND\nWrite your current goal and next steps in at most 256 characters on the Plan line. This replaces your saved plan for the next turn; use Plan: NONE to clear it.\nThe saved plan is your own proposal, not an observed fact. COMMAND must be one command from Available commands. Only the Action command is executed. Stop immediately after the Action line.\n",
+    "on": "# Room Escape Agent\n\n## Goal and observations\nYou are playing a text-based room escape game.\nYour goal is to solve puzzles and escape.\nYou receive the current scene, available targets, tools in your bag,\nand a history of actions and environment feedback.\n\n## Available commands\n| Command | Function |\n| --- | --- |\n| `click(ITEM_NUMBER)` | Examine or interact with a listed scene item, or collect a visible tool. |\n| `move(SCENE_NUMBER)` | Move to a listed nearby scene. |\n| `apply(BAG_TOOL_NUMBER, SCENE_ITEM_NUMBER)` | Use a tool in your bag on a scene item. |\n| `input(TEXT, SCENE_ITEM_NUMBER)` | Submit a string to a scene item that accepts input. |\n| `craft(BAG_TOOL_NUMBER, BAG_TOOL_NUMBER)` | Combine two tools in your bag. |\n| `memo()` | Read automatically recorded observations from earlier turns. |\n\n- For input, TEXT may be unquoted or enclosed in one matching pair of single or double quotes; the outer quotes are not submitted. For example, input(\"AB123\", 1) submits AB123.\n\n## Interaction rules\n- Use the numbers in the CURRENT observation. Numbers can change after each action.\n- Scene numbers and bag numbers are separate. Only use listed targets.\n- Learn from environment feedback and avoid repeating actions that do nothing.\n\n## Thinking rules\n- Keep your reasoning to at most three short sentences.\n- Focus only on the clues needed to choose your next action.\n- Finish the thinking section before giving the final answer.\n\n## Final answer format\nYour final answer must be exactly two lines:\nPlan: SHORT_PLAN\nAction: COMMAND\nWrite your current goal and next steps in at most 256 characters on the Plan line. This replaces your saved plan for the next turn; use Plan: NONE to clear it.\nThe saved plan is your own proposal, not an observed fact. COMMAND must be one command from Available commands. Only the Action command is executed. Stop immediately after the Action line.\n"
+  },
+  "soft_minutes": 2865.0,
+  "hard_minutes": 2875.0,
+  "input_tokens": 3840,
+  "off_tokens": 256,
+  "on_tokens": 4192,
+  "plan_max_chars": 256,
+  "memo_page_tokens": 1200,
+  "model_config": {
+    "architectures": [
+      "Qwen3_5ForConditionalGeneration"
+    ],
+    "image_token_id": 248056,
+    "model_type": "qwen3_5",
+    "text_config": {
+      "attention_bias": false,
+      "attention_dropout": 0.0,
+      "attn_output_gate": true,
+      "dtype": "bfloat16",
+      "eos_token_id": 248044,
+      "full_attention_interval": 4,
+      "head_dim": 256,
+      "hidden_act": "silu",
+      "hidden_size": 4096,
+      "initializer_range": 0.02,
+      "intermediate_size": 12288,
+      "layer_types": [
+        "linear_attention",
+        "linear_attention",
+        "linear_attention",
+        "full_attention",
+        "linear_attention",
+        "linear_attention",
+        "linear_attention",
+        "full_attention",
+        "linear_attention",
+        "linear_attention",
+        "linear_attention",
+        "full_attention",
+        "linear_attention",
+        "linear_attention",
+        "linear_attention",
+        "full_attention",
+        "linear_attention",
+        "linear_attention",
+        "linear_attention",
+        "full_attention",
+        "linear_attention",
+        "linear_attention",
+        "linear_attention",
+        "full_attention",
+        "linear_attention",
+        "linear_attention",
+        "linear_attention",
+        "full_attention",
+        "linear_attention",
+        "linear_attention",
+        "linear_attention",
+        "full_attention"
+      ],
+      "linear_conv_kernel_dim": 4,
+      "linear_key_head_dim": 128,
+      "linear_num_key_heads": 16,
+      "linear_num_value_heads": 32,
+      "linear_value_head_dim": 128,
+      "max_position_embeddings": 262144,
+      "mlp_only_layers": [],
+      "model_type": "qwen3_5_text",
+      "mtp_num_hidden_layers": 1,
+      "mtp_use_dedicated_embeddings": false,
+      "num_attention_heads": 16,
+      "num_hidden_layers": 32,
+      "num_key_value_heads": 4,
+      "rms_norm_eps": 1e-06,
+      "use_cache": true,
+      "vocab_size": 248320,
+      "mamba_ssm_dtype": "float32",
+      "rope_parameters": {
+        "mrope_interleaved": true,
+        "mrope_section": [
+          11,
+          11,
+          10
+        ],
+        "rope_type": "default",
+        "rope_theta": 10000000,
+        "partial_rotary_factor": 0.25
+      }
+    },
+    "tie_word_embeddings": false,
+    "transformers_version": "4.57.0.dev0",
+    "video_token_id": 248057,
+    "vision_config": {
+      "deepstack_visual_indexes": [],
+      "depth": 27,
+      "hidden_act": "gelu_pytorch_tanh",
+      "hidden_size": 1152,
+      "in_channels": 3,
+      "initializer_range": 0.02,
+      "intermediate_size": 4304,
+      "model_type": "qwen3_5",
+      "num_heads": 16,
+      "num_position_embeddings": 2304,
+      "out_hidden_size": 4096,
+      "patch_size": 16,
+      "spatial_merge_size": 2,
+      "temporal_patch_size": 2
+    },
+    "vision_end_token_id": 248054,
+    "vision_start_token_id": 248053
+  },
+  "tokenizer": {
+    "vocab_sha256": "467543819daf0b32f85b6b8e9097aa1ac1675affa59836c26acbc4a22eb83f0f",
+    "chat_template_sha256": "12de9034d5269e8b1fe6012b3538374fcb3941bf93c95fc81b0cf5acf3f08ce4",
+    "length": 248077,
+    "eos_token_id": 248046,
+    "pad_token_id": 248044
+  },
+  "adapter_shapes": {
+    "base_model.model.model.layers.0.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.0.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.1.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.1.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.1.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.1.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.1.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.1.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.1.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.1.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.1.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.1.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.10.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.10.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.10.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.10.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.10.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.10.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.10.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.10.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.10.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.10.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.11.self_attn.k_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.11.self_attn.k_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.11.self_attn.o_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.11.self_attn.o_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.11.self_attn.q_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.11.self_attn.q_proj.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.11.self_attn.v_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.11.self_attn.v_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.12.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.12.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.12.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.12.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.12.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.12.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.12.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.12.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.12.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.12.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.13.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.13.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.13.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.13.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.13.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.13.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.13.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.13.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.13.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.13.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.14.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.14.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.14.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.14.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.14.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.14.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.14.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.14.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.14.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.14.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.15.self_attn.k_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.15.self_attn.k_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.15.self_attn.o_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.15.self_attn.o_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.15.self_attn.q_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.15.self_attn.q_proj.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.15.self_attn.v_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.15.self_attn.v_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.16.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.16.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.16.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.16.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.16.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.16.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.16.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.16.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.16.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.16.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.17.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.17.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.17.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.17.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.17.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.17.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.17.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.17.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.17.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.17.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.18.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.18.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.18.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.18.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.18.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.18.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.18.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.18.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.18.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.18.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.19.self_attn.k_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.19.self_attn.k_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.19.self_attn.o_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.19.self_attn.o_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.19.self_attn.q_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.19.self_attn.q_proj.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.19.self_attn.v_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.19.self_attn.v_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.2.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.2.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.2.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.2.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.2.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.2.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.2.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.2.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.2.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.2.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.20.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.20.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.20.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.20.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.20.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.20.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.20.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.20.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.20.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.20.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.21.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.21.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.21.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.21.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.21.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.21.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.21.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.21.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.21.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.21.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.22.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.22.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.22.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.22.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.22.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.22.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.22.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.22.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.22.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.22.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.23.self_attn.k_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.23.self_attn.k_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.23.self_attn.o_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.23.self_attn.o_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.23.self_attn.q_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.23.self_attn.q_proj.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.23.self_attn.v_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.23.self_attn.v_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.24.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.24.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.24.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.24.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.24.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.24.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.24.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.24.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.24.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.24.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.25.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.25.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.25.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.25.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.25.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.25.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.25.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.25.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.25.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.25.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.26.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.26.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.26.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.26.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.26.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.26.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.26.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.26.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.26.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.26.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.27.self_attn.k_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.27.self_attn.k_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.27.self_attn.o_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.27.self_attn.o_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.27.self_attn.q_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.27.self_attn.q_proj.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.27.self_attn.v_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.27.self_attn.v_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.28.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.28.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.28.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.28.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.28.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.28.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.28.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.28.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.28.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.28.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.29.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.29.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.29.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.29.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.29.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.29.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.29.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.29.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.29.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.29.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.3.self_attn.k_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.3.self_attn.k_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.3.self_attn.o_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.3.self_attn.o_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.3.self_attn.q_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.3.self_attn.q_proj.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.3.self_attn.v_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.3.self_attn.v_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.30.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.30.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.30.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.30.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.30.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.30.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.30.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.30.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.30.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.30.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.31.self_attn.k_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.31.self_attn.k_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.31.self_attn.o_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.31.self_attn.o_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.31.self_attn.q_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.31.self_attn.q_proj.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.31.self_attn.v_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.31.self_attn.v_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.4.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.4.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.4.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.4.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.4.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.4.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.4.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.4.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.4.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.4.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.5.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.5.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.5.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.5.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.5.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.5.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.5.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.5.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.5.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.5.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.6.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.6.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.6.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.6.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.6.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.6.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.6.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.6.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.6.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.6.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.7.self_attn.k_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.7.self_attn.k_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.7.self_attn.o_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.7.self_attn.o_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.7.self_attn.q_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.7.self_attn.q_proj.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.7.self_attn.v_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.7.self_attn.v_proj.lora_B.weight": [
+      1024,
+      8
+    ],
+    "base_model.model.model.layers.8.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.8.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.8.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.8.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.8.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.8.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.8.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.8.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.8.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.8.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.9.linear_attn.in_proj_a.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.9.linear_attn.in_proj_a.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.9.linear_attn.in_proj_b.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.9.linear_attn.in_proj_b.lora_B.weight": [
+      32,
+      8
+    ],
+    "base_model.model.model.layers.9.linear_attn.in_proj_qkv.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.9.linear_attn.in_proj_qkv.lora_B.weight": [
+      8192,
+      8
+    ],
+    "base_model.model.model.layers.9.linear_attn.in_proj_z.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.9.linear_attn.in_proj_z.lora_B.weight": [
+      4096,
+      8
+    ],
+    "base_model.model.model.layers.9.linear_attn.out_proj.lora_A.weight": [
+      8,
+      4096
+    ],
+    "base_model.model.model.layers.9.linear_attn.out_proj.lora_B.weight": [
+      4096,
+      8
+    ]
+  },
+  "escape_bench_commit": "2d42347446a8e9ed4f058fa415d40afa194166a5",
+  "environment_sha256": {
+    "src/env/tool.py": "0d1b3aaeaa86022e36fa1d4669cb11f2da8ff3ca17887e0004f602e4c07219b0",
+    "src/env/global_vars.py": "c1ee2bc81564ac060e5acb68b5a8e34a977582d6ee517cae855f0f44aa68278f",
+    "src/env/bag.py": "1f63d9327865324d867740b3bf10ef26bd884f62d894fbbef8ec28feb193cb05",
+    "src/env/scene.py": "ec45f068f249d8930e35a5656afc91ecd235b6d8edfe3891f5053c827bdc2fd4",
+    "src/env/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/env/graph.py": "6c3d7a54f1a5b71e8b4281e84bb53a6b50f4f85e2a312dcdc99159b09c247af1",
+    "src/env/item.py": "2e98f8a8b3f5687dc52c961e8ef138355aee51a3b05bda42a48c0d3792b5921a",
+    "data/game1-1-easy.yaml": "f4fc2fe67a0ea29a951203507ceb5d0c047305aedbc0393f6fcf8c7dc5b99c1b",
+    "data/game2-1-easy.yaml": "c24f05470b6f7268491abbc24fe3a089c9cc1a23d4bddc1c31fd48326ec8a475",
+    "data/game3-2-easy.yaml": "f216145ba9d8cb602eb70cd869287a31183130c56b9fe4f7ef709022b1a807e7",
+    "data/reference/key_log_1-1.txt": "8df817bbc8572bdf0dd5fa3883a738d3b6f128693b6cd4e9d327028e61664c92",
+    "data/reference/key_log_2-1.txt": "a491d05bef0e2ef59ba8b44cbb7f2508c7df450c4312aba3cb65f3680108da70",
+    "data/reference/key_log_3-2.txt": "57d801f7ba5a38360e125342835467f415b451a8d5c3b4e9c74ca7cd957693fe"
+  },
+  "source": "Report final evaluation manifests; no runtime access to historical runs"
+}

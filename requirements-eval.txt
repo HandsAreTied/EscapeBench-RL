@@ -1,0 +1,10 @@
+# Python 3.11. Install the CUDA build of torch first, as shown in README.
+torch==2.14.1
+transformers[chat-template]==5.24.0
+peft==0.22.0
+accelerate==1.16.0
+safetensors==0.8.0
+tokenizers==0.23.3
+huggingface-hub==2.4.0
+numpy==2.4.6
+PyYAML==6.0.4

@@ -1,0 +1,1064 @@
+{
+  "verified_trajectories": 48,
+  "verified_actions": 89109,
+  "aggregates": [
+    {
+      "game": "game1-1-easy",
+      "policy": "Baseline",
+      "n": 4,
+      "escaped": 2,
+      "total_key_steps": 24,
+      "total_tools": 16,
+      "key_steps": {
+        "mean": 23,
+        "sample_sd": 1.1547005383792515
+      },
+      "tools_collected": {
+        "mean": 16,
+        "sample_sd": 0.0
+      },
+      "progress_pct": {
+        "mean": 97.5,
+        "sample_sd": 2.8867513459481287
+      },
+      "early_exit_progress_pct": {
+        "mean": 23.125,
+        "sample_sd": 12.970318680227818
+      },
+      "hints_used": {
+        "mean": 26.5,
+        "sample_sd": 5.196152422706632
+      },
+      "total_steps": {
+        "mean": 1797,
+        "sample_sd": 308.09738720086546
+      }
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "PPO",
+      "n": 4,
+      "escaped": 1,
+      "total_key_steps": 24,
+      "total_tools": 16,
+      "key_steps": {
+        "mean": 20.75,
+        "sample_sd": 3.947573094109004
+      },
+      "tools_collected": {
+        "mean": 15,
+        "sample_sd": 2.0
+      },
+      "progress_pct": {
+        "mean": 89.375,
+        "sample_sd": 14.772581584363197
+      },
+      "early_exit_progress_pct": {
+        "mean": 15.625,
+        "sample_sd": 3.1457643480294792
+      },
+      "hints_used": {
+        "mean": 29.75,
+        "sample_sd": 5.315072906367325
+      },
+      "total_steps": {
+        "mean": 1908.5,
+        "sample_sd": 279.0
+      }
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "SFT",
+      "n": 4,
+      "escaped": 0,
+      "total_key_steps": 24,
+      "total_tools": 16,
+      "key_steps": {
+        "mean": 19.5,
+        "sample_sd": 3.3166247903554
+      },
+      "tools_collected": {
+        "mean": 14.75,
+        "sample_sd": 1.8929694486000912
+      },
+      "progress_pct": {
+        "mean": 85.625,
+        "sample_sd": 12.970318680227818
+      },
+      "early_exit_progress_pct": {
+        "mean": 21.25,
+        "sample_sd": 8.2915619758885
+      },
+      "hints_used": {
+        "mean": 35,
+        "sample_sd": 1.1547005383792515
+      },
+      "total_steps": {
+        "mean": 2048,
+        "sample_sd": 0.0
+      }
+    },
+    {
+      "game": "game1-1-easy",
+      "policy": "SFT+GAIL-PPO",
+      "n": 4,
+      "escaped": 0,
+      "total_key_steps": 24,
+      "total_tools": 16,
+      "key_steps": {
+        "mean": 19.5,
+        "sample_sd": 1.9148542155126762
+      },
+      "tools_collected": {
+        "mean": 15.5,
+        "sample_sd": 0.5773502691896257
+      },
+      "progress_pct": {
+        "mean": 87.5,
+        "sample_sd": 6.123724356957945
+      },
+      "early_exit_progress_pct": {
+        "mean": 30.625,
+        "sample_sd": 8.260094833999586
+      },
+      "hints_used": {
+        "mean": 32.75,
+        "sample_sd": 0.5
+      },
+      "total_steps": {
+        "mean": 2048,
+        "sample_sd": 0.0
+      }
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "Baseline",
+      "n": 4,
+      "escaped": 3,
+      "total_key_steps": 22,
+      "total_tools": 23,
+      "key_steps": {
+        "mean": 21,
+        "sample_sd": 2.0
+      },
+      "tools_collected": {
+        "mean": 22,
+        "sample_sd": 1.4142135623730951
+      },
+      "progress_pct": {
+        "mean": 95.55555555555556,
+        "sample_sd": 7.481114769157095
+      },
+      "early_exit_progress_pct": {
+        "mean": 11.11111111111111,
+        "sample_sd": 4.800548665487304
+      },
+      "hints_used": {
+        "mean": 23.5,
+        "sample_sd": 5.446711546122731
+      },
+      "total_steps": {
+        "mean": 1704.5,
+        "sample_sd": 245.42819723902957
+      }
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "PPO",
+      "n": 4,
+      "escaped": 2,
+      "total_key_steps": 22,
+      "total_tools": 23,
+      "key_steps": {
+        "mean": 20.75,
+        "sample_sd": 1.8929694486000912
+      },
+      "tools_collected": {
+        "mean": 22,
+        "sample_sd": 1.4142135623730951
+      },
+      "progress_pct": {
+        "mean": 95.0,
+        "sample_sd": 7.342306519110745
+      },
+      "early_exit_progress_pct": {
+        "mean": 9.444444444444445,
+        "sample_sd": 2.1276157950140844
+      },
+      "hints_used": {
+        "mean": 27.5,
+        "sample_sd": 7.32575365861197
+      },
+      "total_steps": {
+        "mean": 1848.75,
+        "sample_sd": 294.6765175578129
+      }
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "SFT",
+      "n": 4,
+      "escaped": 4,
+      "total_key_steps": 22,
+      "total_tools": 23,
+      "key_steps": {
+        "mean": 22,
+        "sample_sd": 0.0
+      },
+      "tools_collected": {
+        "mean": 23,
+        "sample_sd": 0.0
+      },
+      "progress_pct": {
+        "mean": 100.0,
+        "sample_sd": 0.0
+      },
+      "early_exit_progress_pct": {
+        "mean": 14.444444444444445,
+        "sample_sd": 4.25523159002817
+      },
+      "hints_used": {
+        "mean": 18.5,
+        "sample_sd": 1.2909944487358056
+      },
+      "total_steps": {
+        "mean": 1304.25,
+        "sample_sd": 63.756698994432476
+      }
+    },
+    {
+      "game": "game2-1-easy",
+      "policy": "SFT+GAIL-PPO",
+      "n": 4,
+      "escaped": 3,
+      "total_key_steps": 22,
+      "total_tools": 23,
+      "key_steps": {
+        "mean": 21,
+        "sample_sd": 2.0
+      },
+      "tools_collected": {
+        "mean": 21.75,
+        "sample_sd": 1.2583057392117916
+      },
+      "progress_pct": {
+        "mean": 95.0,
+        "sample_sd": 7.114582486036498
+      },
+      "early_exit_progress_pct": {
+        "mean": 28.333333333333332,
+        "sample_sd": 12.619796324000607
+      },
+      "hints_used": {
+        "mean": 19.25,
+        "sample_sd": 10.719919153924002
+      },
+      "total_steps": {
+        "mean": 1426.25,
+        "sample_sd": 516.703896508113
+      }
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "Baseline",
+      "n": 4,
+      "escaped": 0,
+      "total_key_steps": 28,
+      "total_tools": 20,
+      "key_steps": {
+        "mean": 14.25,
+        "sample_sd": 2.3629078131263044
+      },
+      "tools_collected": {
+        "mean": 12.25,
+        "sample_sd": 2.217355782608345
+      },
+      "progress_pct": {
+        "mean": 55.20833333333333,
+        "sample_sd": 9.081039465709738
+      },
+      "early_exit_progress_pct": {
+        "mean": 4.166666666666667,
+        "sample_sd": 1.7010345435994292
+      },
+      "hints_used": {
+        "mean": 33,
+        "sample_sd": 1.1547005383792515
+      },
+      "total_steps": {
+        "mean": 2048,
+        "sample_sd": 0.0
+      }
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "PPO",
+      "n": 4,
+      "escaped": 0,
+      "total_key_steps": 28,
+      "total_tools": 20,
+      "key_steps": {
+        "mean": 11.25,
+        "sample_sd": 1.707825127659933
+      },
+      "tools_collected": {
+        "mean": 10,
+        "sample_sd": 2.160246899469287
+      },
+      "progress_pct": {
+        "mean": 44.27083333333333,
+        "sample_sd": 7.67824457899166
+      },
+      "early_exit_progress_pct": {
+        "mean": 5.208333333333334,
+        "sample_sd": 2.0833333333333335
+      },
+      "hints_used": {
+        "mean": 35,
+        "sample_sd": 2.160246899469287
+      },
+      "total_steps": {
+        "mean": 2048,
+        "sample_sd": 0.0
+      }
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "SFT",
+      "n": 4,
+      "escaped": 0,
+      "total_key_steps": 28,
+      "total_tools": 20,
+      "key_steps": {
+        "mean": 14.25,
+        "sample_sd": 2.8722813232690143
+      },
+      "tools_collected": {
+        "mean": 12.25,
+        "sample_sd": 2.217355782608345
+      },
+      "progress_pct": {
+        "mean": 55.20833333333333,
+        "sample_sd": 10.416666666666664
+      },
+      "early_exit_progress_pct": {
+        "mean": 4.6875,
+        "sample_sd": 4.619491213767385
+      },
+      "hints_used": {
+        "mean": 35,
+        "sample_sd": 1.8257418583505538
+      },
+      "total_steps": {
+        "mean": 2048,
+        "sample_sd": 0.0
+      }
+    },
+    {
+      "game": "game3-2-easy",
+      "policy": "SFT+GAIL-PPO",
+      "n": 4,
+      "escaped": 0,
+      "total_key_steps": 28,
+      "total_tools": 20,
+      "key_steps": {
+        "mean": 13,
+        "sample_sd": 3.4641016151377544
+      },
+      "tools_collected": {
+        "mean": 11,
+        "sample_sd": 2.309401076758503
+      },
+      "progress_pct": {
+        "mean": 50.0,
+        "sample_sd": 12.0281306081172
+      },
+      "early_exit_progress_pct": {
+        "mean": 6.25,
+        "sample_sd": 5.103103630798287
+      },
+      "hints_used": {
+        "mean": 35.75,
+        "sample_sd": 1.707825127659933
+      },
+      "total_steps": {
+        "mean": 2048,
+        "sample_sd": 0.0
+      }
+    }
+  ],
+  "episodes": [
+    {
+      "policy": "Baseline",
+      "game": "game1-1-easy",
+      "seed": 1601,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 22,
+      "total_key_steps": 24,
+      "tools_collected": 16,
+      "total_tools": 16,
+      "progress_pct": 95.0,
+      "early_exit_progress_pct": 32.5,
+      "hints_used": 32
+    },
+    {
+      "policy": "Baseline",
+      "game": "game1-1-easy",
+      "seed": 1602,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 22,
+      "total_key_steps": 24,
+      "tools_collected": 16,
+      "total_tools": 16,
+      "progress_pct": 95.0,
+      "early_exit_progress_pct": 35.0,
+      "hints_used": 29
+    },
+    {
+      "policy": "Baseline",
+      "game": "game1-1-easy",
+      "seed": 1603,
+      "total_steps": 1418,
+      "actual_escape": true,
+      "key_steps": 24,
+      "total_key_steps": 24,
+      "tools_collected": 16,
+      "total_tools": 16,
+      "progress_pct": 100.0,
+      "early_exit_progress_pct": 17.5,
+      "hints_used": 20
+    },
+    {
+      "policy": "Baseline",
+      "game": "game1-1-easy",
+      "seed": 1604,
+      "total_steps": 1674,
+      "actual_escape": true,
+      "key_steps": 24,
+      "total_key_steps": 24,
+      "tools_collected": 16,
+      "total_tools": 16,
+      "progress_pct": 100.0,
+      "early_exit_progress_pct": 7.5,
+      "hints_used": 25
+    },
+    {
+      "policy": "Baseline",
+      "game": "game2-1-easy",
+      "seed": 1601,
+      "total_steps": 1701,
+      "actual_escape": true,
+      "key_steps": 22,
+      "total_key_steps": 22,
+      "tools_collected": 23,
+      "total_tools": 23,
+      "progress_pct": 100.0,
+      "early_exit_progress_pct": 6.666666666666667,
+      "hints_used": 24
+    },
+    {
+      "policy": "Baseline",
+      "game": "game2-1-easy",
+      "seed": 1602,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 18,
+      "total_key_steps": 22,
+      "tools_collected": 20,
+      "total_tools": 23,
+      "progress_pct": 84.44444444444444,
+      "early_exit_progress_pct": 11.11111111111111,
+      "hints_used": 31
+    },
+    {
+      "policy": "Baseline",
+      "game": "game2-1-easy",
+      "seed": 1603,
+      "total_steps": 1584,
+      "actual_escape": true,
+      "key_steps": 22,
+      "total_key_steps": 22,
+      "tools_collected": 22,
+      "total_tools": 23,
+      "progress_pct": 97.77777777777777,
+      "early_exit_progress_pct": 8.88888888888889,
+      "hints_used": 19
+    },
+    {
+      "policy": "Baseline",
+      "game": "game2-1-easy",
+      "seed": 1604,
+      "total_steps": 1485,
+      "actual_escape": true,
+      "key_steps": 22,
+      "total_key_steps": 22,
+      "tools_collected": 23,
+      "total_tools": 23,
+      "progress_pct": 100.0,
+      "early_exit_progress_pct": 17.77777777777778,
+      "hints_used": 20
+    },
+    {
+      "policy": "Baseline",
+      "game": "game3-2-easy",
+      "seed": 1601,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 16,
+      "total_key_steps": 28,
+      "tools_collected": 13,
+      "total_tools": 20,
+      "progress_pct": 60.416666666666664,
+      "early_exit_progress_pct": 2.0833333333333335,
+      "hints_used": 32
+    },
+    {
+      "policy": "Baseline",
+      "game": "game3-2-easy",
+      "seed": 1602,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 16,
+      "total_key_steps": 28,
+      "tools_collected": 13,
+      "total_tools": 20,
+      "progress_pct": 60.416666666666664,
+      "early_exit_progress_pct": 4.166666666666667,
+      "hints_used": 34
+    },
+    {
+      "policy": "Baseline",
+      "game": "game3-2-easy",
+      "seed": 1603,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 14,
+      "total_key_steps": 28,
+      "tools_collected": 14,
+      "total_tools": 20,
+      "progress_pct": 58.333333333333336,
+      "early_exit_progress_pct": 6.25,
+      "hints_used": 32
+    },
+    {
+      "policy": "Baseline",
+      "game": "game3-2-easy",
+      "seed": 1604,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 11,
+      "total_key_steps": 28,
+      "tools_collected": 9,
+      "total_tools": 20,
+      "progress_pct": 41.666666666666664,
+      "early_exit_progress_pct": 4.166666666666667,
+      "hints_used": 34
+    },
+    {
+      "policy": "SFT+GAIL-PPO",
+      "game": "game1-1-easy",
+      "seed": 1601,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 20,
+      "total_key_steps": 24,
+      "tools_collected": 16,
+      "total_tools": 16,
+      "progress_pct": 90.0,
+      "early_exit_progress_pct": 40.0,
+      "hints_used": 33
+    },
+    {
+      "policy": "SFT+GAIL-PPO",
+      "game": "game1-1-easy",
+      "seed": 1602,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 18,
+      "total_key_steps": 24,
+      "tools_collected": 15,
+      "total_tools": 16,
+      "progress_pct": 82.5,
+      "early_exit_progress_pct": 35.0,
+      "hints_used": 33
+    },
+    {
+      "policy": "SFT+GAIL-PPO",
+      "game": "game1-1-easy",
+      "seed": 1603,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 18,
+      "total_key_steps": 24,
+      "tools_collected": 15,
+      "total_tools": 16,
+      "progress_pct": 82.5,
+      "early_exit_progress_pct": 22.5,
+      "hints_used": 32
+    },
+    {
+      "policy": "SFT+GAIL-PPO",
+      "game": "game1-1-easy",
+      "seed": 1604,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 22,
+      "total_key_steps": 24,
+      "tools_collected": 16,
+      "total_tools": 16,
+      "progress_pct": 95.0,
+      "early_exit_progress_pct": 25.0,
+      "hints_used": 33
+    },
+    {
+      "policy": "SFT+GAIL-PPO",
+      "game": "game2-1-easy",
+      "seed": 1601,
+      "total_steps": 1281,
+      "actual_escape": true,
+      "key_steps": 22,
+      "total_key_steps": 22,
+      "tools_collected": 22,
+      "total_tools": 23,
+      "progress_pct": 97.77777777777777,
+      "early_exit_progress_pct": 26.666666666666668,
+      "hints_used": 17
+    },
+    {
+      "policy": "SFT+GAIL-PPO",
+      "game": "game2-1-easy",
+      "seed": 1602,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 18,
+      "total_key_steps": 22,
+      "tools_collected": 20,
+      "total_tools": 23,
+      "progress_pct": 84.44444444444444,
+      "early_exit_progress_pct": 46.666666666666664,
+      "hints_used": 33
+    },
+    {
+      "policy": "SFT+GAIL-PPO",
+      "game": "game2-1-easy",
+      "seed": 1603,
+      "total_steps": 1562,
+      "actual_escape": true,
+      "key_steps": 22,
+      "total_key_steps": 22,
+      "tools_collected": 22,
+      "total_tools": 23,
+      "progress_pct": 97.77777777777777,
+      "early_exit_progress_pct": 20.0,
+      "hints_used": 20
+    },
+    {
+      "policy": "SFT+GAIL-PPO",
+      "game": "game2-1-easy",
+      "seed": 1604,
+      "total_steps": 814,
+      "actual_escape": true,
+      "key_steps": 22,
+      "total_key_steps": 22,
+      "tools_collected": 23,
+      "total_tools": 23,
+      "progress_pct": 100.0,
+      "early_exit_progress_pct": 20.0,
+      "hints_used": 7
+    },
+    {
+      "policy": "SFT+GAIL-PPO",
+      "game": "game3-2-easy",
+      "seed": 1601,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 16,
+      "total_key_steps": 28,
+      "tools_collected": 13,
+      "total_tools": 20,
+      "progress_pct": 60.416666666666664,
+      "early_exit_progress_pct": 10.416666666666666,
+      "hints_used": 34
+    },
+    {
+      "policy": "SFT+GAIL-PPO",
+      "game": "game3-2-easy",
+      "seed": 1602,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 10,
+      "total_key_steps": 28,
+      "tools_collected": 9,
+      "total_tools": 20,
+      "progress_pct": 39.583333333333336,
+      "early_exit_progress_pct": 4.166666666666667,
+      "hints_used": 36
+    },
+    {
+      "policy": "SFT+GAIL-PPO",
+      "game": "game3-2-easy",
+      "seed": 1603,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 10,
+      "total_key_steps": 28,
+      "tools_collected": 9,
+      "total_tools": 20,
+      "progress_pct": 39.583333333333336,
+      "early_exit_progress_pct": 0.0,
+      "hints_used": 38
+    },
+    {
+      "policy": "SFT+GAIL-PPO",
+      "game": "game3-2-easy",
+      "seed": 1604,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 16,
+      "total_key_steps": 28,
+      "tools_collected": 13,
+      "total_tools": 20,
+      "progress_pct": 60.416666666666664,
+      "early_exit_progress_pct": 10.416666666666666,
+      "hints_used": 35
+    },
+    {
+      "policy": "PPO",
+      "game": "game1-1-easy",
+      "seed": 1601,
+      "total_steps": 1490,
+      "actual_escape": true,
+      "key_steps": 24,
+      "total_key_steps": 24,
+      "tools_collected": 16,
+      "total_tools": 16,
+      "progress_pct": 100.0,
+      "early_exit_progress_pct": 20.0,
+      "hints_used": 22
+    },
+    {
+      "policy": "PPO",
+      "game": "game1-1-easy",
+      "seed": 1602,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 22,
+      "total_key_steps": 24,
+      "tools_collected": 16,
+      "total_tools": 16,
+      "progress_pct": 95.0,
+      "early_exit_progress_pct": 15.0,
+      "hints_used": 31
+    },
+    {
+      "policy": "PPO",
+      "game": "game1-1-easy",
+      "seed": 1603,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 22,
+      "total_key_steps": 24,
+      "tools_collected": 16,
+      "total_tools": 16,
+      "progress_pct": 95.0,
+      "early_exit_progress_pct": 15.0,
+      "hints_used": 32
+    },
+    {
+      "policy": "PPO",
+      "game": "game1-1-easy",
+      "seed": 1604,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 15,
+      "total_key_steps": 24,
+      "tools_collected": 12,
+      "total_tools": 16,
+      "progress_pct": 67.5,
+      "early_exit_progress_pct": 12.5,
+      "hints_used": 34
+    },
+    {
+      "policy": "PPO",
+      "game": "game2-1-easy",
+      "seed": 1601,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 21,
+      "total_key_steps": 22,
+      "tools_collected": 22,
+      "total_tools": 23,
+      "progress_pct": 95.55555555555556,
+      "early_exit_progress_pct": 6.666666666666667,
+      "hints_used": 32
+    },
+    {
+      "policy": "PPO",
+      "game": "game2-1-easy",
+      "seed": 1602,
+      "total_steps": 1424,
+      "actual_escape": true,
+      "key_steps": 22,
+      "total_key_steps": 22,
+      "tools_collected": 23,
+      "total_tools": 23,
+      "progress_pct": 100.0,
+      "early_exit_progress_pct": 8.88888888888889,
+      "hints_used": 17
+    },
+    {
+      "policy": "PPO",
+      "game": "game2-1-easy",
+      "seed": 1603,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 18,
+      "total_key_steps": 22,
+      "tools_collected": 20,
+      "total_tools": 23,
+      "progress_pct": 84.44444444444444,
+      "early_exit_progress_pct": 11.11111111111111,
+      "hints_used": 33
+    },
+    {
+      "policy": "PPO",
+      "game": "game2-1-easy",
+      "seed": 1604,
+      "total_steps": 1875,
+      "actual_escape": true,
+      "key_steps": 22,
+      "total_key_steps": 22,
+      "tools_collected": 23,
+      "total_tools": 23,
+      "progress_pct": 100.0,
+      "early_exit_progress_pct": 11.11111111111111,
+      "hints_used": 28
+    },
+    {
+      "policy": "PPO",
+      "game": "game3-2-easy",
+      "seed": 1601,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 11,
+      "total_key_steps": 28,
+      "tools_collected": 10,
+      "total_tools": 20,
+      "progress_pct": 43.75,
+      "early_exit_progress_pct": 4.166666666666667,
+      "hints_used": 37
+    },
+    {
+      "policy": "PPO",
+      "game": "game3-2-easy",
+      "seed": 1602,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 9,
+      "total_key_steps": 28,
+      "tools_collected": 8,
+      "total_tools": 20,
+      "progress_pct": 35.416666666666664,
+      "early_exit_progress_pct": 8.333333333333334,
+      "hints_used": 35
+    },
+    {
+      "policy": "PPO",
+      "game": "game3-2-easy",
+      "seed": 1603,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 12,
+      "total_key_steps": 28,
+      "tools_collected": 9,
+      "total_tools": 20,
+      "progress_pct": 43.75,
+      "early_exit_progress_pct": 4.166666666666667,
+      "hints_used": 36
+    },
+    {
+      "policy": "PPO",
+      "game": "game3-2-easy",
+      "seed": 1604,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 13,
+      "total_key_steps": 28,
+      "tools_collected": 13,
+      "total_tools": 20,
+      "progress_pct": 54.166666666666664,
+      "early_exit_progress_pct": 4.166666666666667,
+      "hints_used": 32
+    },
+    {
+      "policy": "SFT",
+      "game": "game1-1-easy",
+      "seed": 1601,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 22,
+      "total_key_steps": 24,
+      "tools_collected": 16,
+      "total_tools": 16,
+      "progress_pct": 95.0,
+      "early_exit_progress_pct": 15.0,
+      "hints_used": 36
+    },
+    {
+      "policy": "SFT",
+      "game": "game1-1-easy",
+      "seed": 1602,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 22,
+      "total_key_steps": 24,
+      "tools_collected": 16,
+      "total_tools": 16,
+      "progress_pct": 95.0,
+      "early_exit_progress_pct": 22.5,
+      "hints_used": 34
+    },
+    {
+      "policy": "SFT",
+      "game": "game1-1-easy",
+      "seed": 1603,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 19,
+      "total_key_steps": 24,
+      "tools_collected": 15,
+      "total_tools": 16,
+      "progress_pct": 85.0,
+      "early_exit_progress_pct": 15.0,
+      "hints_used": 36
+    },
+    {
+      "policy": "SFT",
+      "game": "game1-1-easy",
+      "seed": 1604,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 15,
+      "total_key_steps": 24,
+      "tools_collected": 12,
+      "total_tools": 16,
+      "progress_pct": 67.5,
+      "early_exit_progress_pct": 32.5,
+      "hints_used": 34
+    },
+    {
+      "policy": "SFT",
+      "game": "game2-1-easy",
+      "seed": 1601,
+      "total_steps": 1351,
+      "actual_escape": true,
+      "key_steps": 22,
+      "total_key_steps": 22,
+      "tools_collected": 23,
+      "total_tools": 23,
+      "progress_pct": 100.0,
+      "early_exit_progress_pct": 17.77777777777778,
+      "hints_used": 19
+    },
+    {
+      "policy": "SFT",
+      "game": "game2-1-easy",
+      "seed": 1602,
+      "total_steps": 1359,
+      "actual_escape": true,
+      "key_steps": 22,
+      "total_key_steps": 22,
+      "tools_collected": 23,
+      "total_tools": 23,
+      "progress_pct": 100.0,
+      "early_exit_progress_pct": 8.88888888888889,
+      "hints_used": 20
+    },
+    {
+      "policy": "SFT",
+      "game": "game2-1-easy",
+      "seed": 1603,
+      "total_steps": 1223,
+      "actual_escape": true,
+      "key_steps": 22,
+      "total_key_steps": 22,
+      "tools_collected": 23,
+      "total_tools": 23,
+      "progress_pct": 100.0,
+      "early_exit_progress_pct": 17.77777777777778,
+      "hints_used": 17
+    },
+    {
+      "policy": "SFT",
+      "game": "game2-1-easy",
+      "seed": 1604,
+      "total_steps": 1284,
+      "actual_escape": true,
+      "key_steps": 22,
+      "total_key_steps": 22,
+      "tools_collected": 23,
+      "total_tools": 23,
+      "progress_pct": 100.0,
+      "early_exit_progress_pct": 13.333333333333334,
+      "hints_used": 18
+    },
+    {
+      "policy": "SFT",
+      "game": "game3-2-easy",
+      "seed": 1601,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 16,
+      "total_key_steps": 28,
+      "tools_collected": 13,
+      "total_tools": 20,
+      "progress_pct": 60.416666666666664,
+      "early_exit_progress_pct": 10.416666666666666,
+      "hints_used": 36
+    },
+    {
+      "policy": "SFT",
+      "game": "game3-2-easy",
+      "seed": 1602,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 10,
+      "total_key_steps": 28,
+      "tools_collected": 9,
+      "total_tools": 20,
+      "progress_pct": 39.583333333333336,
+      "early_exit_progress_pct": 0.0,
+      "hints_used": 37
+    },
+    {
+      "policy": "SFT",
+      "game": "game3-2-easy",
+      "seed": 1603,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 15,
+      "total_key_steps": 28,
+      "tools_collected": 14,
+      "total_tools": 20,
+      "progress_pct": 60.416666666666664,
+      "early_exit_progress_pct": 2.0833333333333335,
+      "hints_used": 33
+    },
+    {
+      "policy": "SFT",
+      "game": "game3-2-easy",
+      "seed": 1604,
+      "total_steps": 2048,
+      "actual_escape": false,
+      "key_steps": 16,
+      "total_key_steps": 28,
+      "tools_collected": 13,
+      "total_tools": 20,
+      "progress_pct": 60.416666666666664,
+      "early_exit_progress_pct": 6.25,
+      "hints_used": 34
+    }
+  ]
+}

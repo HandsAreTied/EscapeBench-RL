@@ -1,0 +1,102 @@
+{
+  "Baseline": {
+    "source_run": "batch_scenarios_baseline/20261129_234215_c603cbd0",
+    "summary_sha256": "3b4da174033fcc4961d828f5d2e341a89450260139d1098e6252ba5fafd4b094",
+    "reason": "completed",
+    "counts_by_game": {
+      "game1-1-easy": {
+        "started": 4,
+        "escaped": 2,
+        "turn_limit": 2,
+        "censored": 0
+      },
+      "game2-1-easy": {
+        "started": 4,
+        "escaped": 3,
+        "turn_limit": 1,
+        "censored": 0
+      },
+      "game3-2-easy": {
+        "started": 4,
+        "escaped": 0,
+        "turn_limit": 4,
+        "censored": 0
+      }
+    }
+  },
+  "PPO": {
+    "source_run": "ppo_potential_eval/20261204_105943_9c23799d",
+    "summary_sha256": "5e9bc1e054351c10528544c2c58b31e00a506de48c9eb936be2260ce791612f5",
+    "reason": "completed",
+    "counts_by_game": {
+      "game1-1-easy": {
+        "started": 4,
+        "escaped": 1,
+        "turn_limit": 3,
+        "censored": 0
+      },
+      "game2-1-easy": {
+        "started": 4,
+        "escaped": 2,
+        "turn_limit": 2,
+        "censored": 0
+      },
+      "game3-2-easy": {
+        "started": 4,
+        "escaped": 0,
+        "turn_limit": 4,
+        "censored": 0
+      }
+    }
+  },
+  "SFT": {
+    "source_run": "expert_sft_eval/20261204_111900_d777c382",
+    "summary_sha256": "2e97a221d3a98989f635532bec053ce80870c36d78eadee2138c83e9a6678375",
+    "reason": "completed",
+    "counts_by_game": {
+      "game1-1-easy": {
+        "started": 4,
+        "escaped": 0,
+        "turn_limit": 4,
+        "censored": 0
+      },
+      "game2-1-easy": {
+        "started": 4,
+        "escaped": 4,
+        "turn_limit": 0,
+        "censored": 0
+      },
+      "game3-2-easy": {
+        "started": 4,
+        "escaped": 0,
+        "turn_limit": 4,
+        "censored": 0
+      }
+    }
+  },
+  "SFT+GAIL-PPO": {
+    "source_run": "sft_gail_ppo_eval/20261207_184531_f504b264",
+    "summary_sha256": "a78d1732e2549acf4cebb991dffcab669d621cefcf7889cd31718590762e79f0",
+    "reason": "completed",
+    "counts_by_game": {
+      "game1-1-easy": {
+        "started": 4,
+        "escaped": 0,
+        "turn_limit": 4,
+        "censored": 0
+      },
+      "game2-1-easy": {
+        "started": 4,
+        "escaped": 3,
+        "turn_limit": 1,
+        "censored": 0
+      },
+      "game3-2-easy": {
+        "started": 4,
+        "escaped": 0,
+        "turn_limit": 4,
+        "censored": 0
+      }
+    }
+  }
+}

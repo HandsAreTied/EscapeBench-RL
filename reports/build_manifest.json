@@ -1,0 +1,193 @@
+{
+  "title": "The Great Escape",
+  "author": "20210024 김재현",
+  "slides": 17,
+  "main_slides": 14,
+  "appendix_slides": 3,
+  "data_trajectories": 48,
+  "data_actions": 89109,
+  "font": {
+    "body": "Noto Sans KR",
+    "table_latin": "Times New Roman",
+    "table_korean": "Noto Sans KR",
+    "equations": "Original lecture PDF captures; Computer Modern SVG/PNG for project formulas"
+  },
+  "authoring": "Artifact Tool; native text, tables and charts; original PDF captures",
+  "validation": {
+    "package_integrity": "pass",
+    "layout": "pass",
+    "native_charts": 7,
+    "native_tables": 8,
+    "embedded_chart_workbooks": 7,
+    "powerpoint_opened_slides": 17,
+    "powerpoint_rendered_slides": 17,
+    "pdf_pages": 17,
+    "manual_visual_review": "Typography and text fit on GAIL slide inspected in PowerPoint render; all 17 previews regenerated.",
+    "model_download_hyperlink_in_pptx_and_pdf": true,
+    "latest_edit_scope": "GAIL slide typography aligned to PPO: definitions 14pt, body 22pt, step headings 23pt; all text and other slides preserved.",
+    "full_deck_revalidation": "Existing charts and embedded workbooks preserved byte for byte; existing cache findings not repaired."
+  },
+  "preview_note": "PDF and previews exported from the final PPTX bytes using installed Microsoft PowerPoint.",
+  "source_files": {
+    "results/policy_metrics/summary.json": "c6bd1d63006926faa3ebb3d21b69d2d82ab2718009c8035c1e41979e051f82d8",
+    "results/policy_metrics/metrics.json": "2125e0e04e4c63d9b286eb29bab8ea157a74fba4933012b3067fc17e3ff3389e",
+    "reports/data/paired_progress_ci.json": "56fab1b7c06673ab5a8d37694a53f114f09c25ccf6b3160e6d008b8fb98e2d52",
+    "reports/data/reward_audit_summary.json": "d9b41a532acc30ca20e7cfb561830468d59fc18fec8e5ed602891d82b6283054",
+    "reports/data/training_evidence.json": "8159ea366f87d8f6102dbe940ca4bfae34edae8bcb8e855d868689bc1f711f9e",
+    "project_handout.pdf": "a71ba25d4f04bf295ec8b00d837b481a65d0558cd51520c979a6750bb4889be0",
+    "C:/Users/jhkim/Downloads/2412.13549v2.pdf": "1c2965ec0e73e0684f0fa19094b5d679d7daa7d713d303dcba2073c85189f598"
+  },
+  "files": {
+    "The_Great_Escape.pptx": "d0098f4800d46c4c65da9dae631e722e74ac1803224fb54b5f481e9ce2ac6c03",
+    "The_Great_Escape.pdf": "5fdcd6df3f344b956c7bb609acffba609e0ce23f4a85a657e3b8687cdc6c40ff",
+    "slide_content.json": "a70e3d1a620c9fbe5d81158fb9b71a0744645b765551cb82558cf6f274934f25"
+  },
+  "table_style": "booktabs: black text, no shading or vertical rules, top/header/bottom horizontal rules",
+  "chapters": [
+    {
+      "title": "1. 문제와 설계",
+      "slides": [
+        2,
+        7
+      ]
+    },
+    {
+      "title": "2. 평가 결과와 해석",
+      "slides": [
+        8,
+        12
+      ]
+    },
+    {
+      "title": "3. 개선 방향과 결론",
+      "slides": [
+        13,
+        14
+      ]
+    },
+    {
+      "title": "부록",
+      "slides": [
+        15,
+        17
+      ]
+    }
+  ],
+  "heading_style": "Exact prior_work_evidence frame assets and title geometry; CHAPTER ribbon and numeral, unnumbered functional titles, subtitles above original divider",
+  "table_spacing": "Compact row heights and column widths, 6px vertical and 12px horizontal padding; original type sizes retained",
+  "formula_sources": [
+    {
+      "key": "bc",
+      "file": "LectureScript_11_IL.pdf",
+      "page": 4,
+      "rect": [
+        304,
+        307,
+        532,
+        372
+      ],
+      "slide": 5
+    },
+    {
+      "key": "ppo",
+      "file": "Fall2026_RL_Slides_09_PPO_v2.pdf",
+      "page": 24,
+      "rect": [
+        173,
+        276,
+        669,
+        315
+      ],
+      "slide": 4
+    },
+    {
+      "key": "gail",
+      "file": "Fall2026_RL_Slides_13_InverseRL.pdf",
+      "page": 20,
+      "rect": [
+        161,
+        85,
+        673,
+        119
+      ],
+      "slide": 4
+    },
+    {
+      "key": "gae",
+      "file": "Fall2026_RL_Slides_09_PPO_v2.pdf",
+      "page": 38,
+      "rect": [
+        134,
+        396,
+        614,
+        465
+      ],
+      "slide": 11
+    },
+    {
+      "key": "gail",
+      "file": "Fall2026_RL_Slides_13_InverseRL.pdf",
+      "page": 20,
+      "rect": [
+        161,
+        85,
+        673,
+        119
+      ],
+      "slide": 7
+    }
+  ],
+  "formula_style": "Four distinct original lecture formula captures; repeated policy objectives consolidated on methods slide; project reward formulas retained",
+  "table_korean_font": "Noto Sans KR",
+  "native_table_count": 8,
+  "cover_question": "학습한 Agent는 방탈출을 더 잘할 수 있을까?",
+  "paper_screenshot_sources": [
+    {
+      "asset": "escape_tool",
+      "source": "C:\\Users\\jhkim\\Downloads\\2412.13549v2.pdf",
+      "page": 1,
+      "crop": [
+        305,
+        220,
+        516,
+        406
+      ]
+    },
+    {
+      "asset": "escape_environment",
+      "source": "C:\\Users\\jhkim\\Downloads\\2412.13549v2.pdf",
+      "page": 4,
+      "crop": [
+        95,
+        69,
+        505,
+        240
+      ]
+    },
+    {
+      "asset": "escape_baseagent",
+      "source": "C:\\Users\\jhkim\\Downloads\\2412.13549v2.pdf",
+      "page": 5,
+      "crop": [
+        220,
+        398,
+        390,
+        541
+      ]
+    },
+    {
+      "asset": "bc_shift",
+      "source": "C:\\Users\\jhkim\\Desktop\\SG_Uni\\8학기\\강화학습개론\\final\\LectureScript_11_IL.pdf",
+      "page": 6,
+      "crop": [
+        56,
+        165,
+        469,
+        390
+      ]
+    }
+  ],
+  "writing_style": "Factual statements use concise noun endings; interpretations and limitations use polite declarative endings",
+  "metric_definitions": "bool/int/rate; paper terminology Total Steps and Early Exit Progress; project auxiliary metrics explicitly marked; individual ranges and aggregation distinguished",
+  "model_download_url": "https://drive.google.com/file/d/1GCgFmdzUoExhkNK4PVwuGNj8cqY4y5To/view?usp=drive_link"
+}

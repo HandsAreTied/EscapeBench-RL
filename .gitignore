@@ -1,0 +1,41 @@
+# Credentials and local working records
+.env
+.env.*
+!.env.example
+**/secret.json
+**/*credentials*.json
+*.pem
+*.key
+AGENTS.md
+PROJECT_CONTEXT.md
+PROJECT_STATUS.md
+project_handout.pdf
+강화학습개론_기말/
+# Runtime and large artifacts
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+logs/
+checkpoints/
+models/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.pkl
+*.out
+*.err
+
+# Model-free environment demo
+.venv-cpu/
+.venv-eval/
+outputs/
+.work/
+.report-build/
+EXTERNAL_USE.md
+EXPORT_MANIFEST.json
+~$*
+Thumbs.db

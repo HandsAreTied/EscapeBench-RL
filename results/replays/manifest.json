@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "environment_files_sha256": {
+    "src/env/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/env/bag.py": "1f63d9327865324d867740b3bf10ef26bd884f62d894fbbef8ec28feb193cb05",
+    "src/env/global_vars.py": "c1ee2bc81564ac060e5acb68b5a8e34a977582d6ee517cae855f0f44aa68278f",
+    "src/env/graph.py": "6c3d7a54f1a5b71e8b4281e84bb53a6b50f4f85e2a312dcdc99159b09c247af1",
+    "src/env/item.py": "2e98f8a8b3f5687dc52c961e8ef138355aee51a3b05bda42a48c0d3792b5921a",
+    "src/env/scene.py": "ec45f068f249d8930e35a5656afc91ecd235b6d8edfe3891f5053c827bdc2fd4",
+    "src/env/tool.py": "0d1b3aaeaa86022e36fa1d4669cb11f2da8ff3ca17887e0004f602e4c07219b0",
+    "data/game1-1-easy.yaml": "f4fc2fe67a0ea29a951203507ceb5d0c047305aedbc0393f6fcf8c7dc5b99c1b",
+    "data/game2-1-easy.yaml": "c24f05470b6f7268491abbc24fe3a089c9cc1a23d4bddc1c31fd48326ec8a475",
+    "data/game3-2-easy.yaml": "f216145ba9d8cb602eb70cd869287a31183130c56b9fe4f7ef709022b1a807e7"
+  },
+  "source_events": [
+    {
+      "method": "baseline",
+      "run": "20261129_234215_c603cbd0",
+      "sha256": "c58a7473bdbbfa397fe09537490a76bab6695664f3957dd89d0ea2d1512e93f2"
+    },
+    {
+      "method": "ppo",
+      "run": "20261204_105943_9c23799d",
+      "sha256": "c9c24d26f189a8b3788f706115082aecd082c2263c1569174376494291499f85"
+    },
+    {
+      "method": "sft",
+      "run": "20261204_111900_d777c382",
+      "sha256": "254d5bcb7fa977e4e1dd0b4e85020f7a2156895dcb6ae1280c0b29a08e9b1c98"
+    },
+    {
+      "method": "gail",
+      "run": "20261207_184531_f504b264",
+      "sha256": "9246f8f038298a089a8368d43cdb462a6e9eb2f4b2a1835a63004507f26d09e4"
+    }
+  ],
+  "trajectories": [
+    {
+      "method": "baseline",
+      "game": "game1-1-easy",
+      "seed": 1601,
+      "file": "baseline_game1-1-easy_1601.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 22,
+      "sha256": "97e5ba3d2dd91bbf19d58e1cfd234819cd84c78ccd60e0884d206c8cc8a5f43f"
+    },
+    {
+      "method": "baseline",
+      "game": "game1-1-easy",
+      "seed": 1602,
+      "file": "baseline_game1-1-easy_1602.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 22,
+      "sha256": "bc769af410874e04d23618cccd9a80f006e0be935777aa6f86168af0b6b57642"
+    },
+    {
+      "method": "baseline",
+      "game": "game1-1-easy",
+      "seed": 1603,
+      "file": "baseline_game1-1-easy_1603.jsonl.gz",
+      "steps": 1418,
+      "actual_escape": true,
+      "final_key_steps": 24,
+      "sha256": "f57824c532d3ff7b35112fa6b913e22b383e6b1e863bbc19eb7ee9366f2ac601"
+    },
+    {
+      "method": "baseline",
+      "game": "game1-1-easy",
+      "seed": 1604,
+      "file": "baseline_game1-1-easy_1604.jsonl.gz",
+      "steps": 1674,
+      "actual_escape": true,
+      "final_key_steps": 24,
+      "sha256": "1bc2f344311c6630cf0704dcfaeca9e139f60ea5c332d47353422b545c077d3c"
+    },
+    {
+      "method": "baseline",
+      "game": "game2-1-easy",
+      "seed": 1601,
+      "file": "baseline_game2-1-easy_1601.jsonl.gz",
+      "steps": 1701,
+      "actual_escape": true,
+      "final_key_steps": 22,
+      "sha256": "1a7f5176e5d09b4042d709728b265d711ec96f05bde38cd88dab1b9c6aea7698"
+    },
+    {
+      "method": "baseline",
+      "game": "game2-1-easy",
+      "seed": 1602,
+      "file": "baseline_game2-1-easy_1602.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 18,
+      "sha256": "73c266646db5d29ab1cc6df49f396697a81632a54757403a6803922c357b06aa"
+    },
+    {
+      "method": "baseline",
+      "game": "game2-1-easy",
+      "seed": 1603,
+      "file": "baseline_game2-1-easy_1603.jsonl.gz",
+      "steps": 1584,
+      "actual_escape": true,
+      "final_key_steps": 22,
+      "sha256": "baca62af34b5afaf2136ecc6b3413034090ae0ad922af670deb28f7d1d384539"
+    },
+    {
+      "method": "baseline",
+      "game": "game2-1-easy",
+      "seed": 1604,
+      "file": "baseline_game2-1-easy_1604.jsonl.gz",
+      "steps": 1485,
+      "actual_escape": true,
+      "final_key_steps": 22,
+      "sha256": "d3001634bbef1950e3d45882a879c28445f7b79ed07d4a32a5f29f3c8ec31924"
+    },
+    {
+      "method": "baseline",
+      "game": "game3-2-easy",
+      "seed": 1601,
+      "file": "baseline_game3-2-easy_1601.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 16,
+      "sha256": "5d5772392bffe6e4da4a586bd27e1b573556788e4a35390d5c91d2f19a4e5a7d"
+    },
+    {
+      "method": "baseline",
+      "game": "game3-2-easy",
+      "seed": 1602,
+      "file": "baseline_game3-2-easy_1602.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 16,
+      "sha256": "7468d195d1c175b27f3b9a31d0da147da34485ad576884b0a2b5ad84b098de6a"
+    },
+    {
+      "method": "baseline",
+      "game": "game3-2-easy",
+      "seed": 1603,
+      "file": "baseline_game3-2-easy_1603.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 14,
+      "sha256": "3e05627b9f888f4edc2b04b76a18c4da1e8796fa23fe6b4bb39b14377bf50ffe"
+    },
+    {
+      "method": "baseline",
+      "game": "game3-2-easy",
+      "seed": 1604,
+      "file": "baseline_game3-2-easy_1604.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 11,
+      "sha256": "2b8bb14d62242058ede4baf95550ed3a95954e2daca50729c2469741685d7b7e"
+    },
+    {
+      "method": "gail",
+      "game": "game1-1-easy",
+      "seed": 1601,
+      "file": "gail_game1-1-easy_1601.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 20,
+      "sha256": "6530517714d7df4ab7181f300bf2c0c0a03c44b2795f1c33b9ebcd239521d49a"
+    },
+    {
+      "method": "gail",
+      "game": "game1-1-easy",
+      "seed": 1602,
+      "file": "gail_game1-1-easy_1602.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 18,
+      "sha256": "6f7709524cc51d3e15dde7792d59cbbff41d3853e6c2c94d246dec4ab1de434d"
+    },
+    {
+      "method": "gail",
+      "game": "game1-1-easy",
+      "seed": 1603,
+      "file": "gail_game1-1-easy_1603.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 18,
+      "sha256": "16a3e488426fab026a8b3a815d8df6dc4d09f3dd05382250974cf120cd5f9359"
+    },
+    {
+      "method": "gail",
+      "game": "game1-1-easy",
+      "seed": 1604,
+      "file": "gail_game1-1-easy_1604.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 22,
+      "sha256": "fa1fca53653f9b3456c7c03c9a45c529c959cf3496144c2a1b47041ee208c97d"
+    },
+    {
+      "method": "gail",
+      "game": "game2-1-easy",
+      "seed": 1601,
+      "file": "gail_game2-1-easy_1601.jsonl.gz",
+      "steps": 1281,
+      "actual_escape": true,
+      "final_key_steps": 22,
+      "sha256": "e3776bf398bdb7156668ce0c2f03f65ff2d69491fdbee5bf04ff7671f296f9a4"
+    },
+    {
+      "method": "gail",
+      "game": "game2-1-easy",
+      "seed": 1602,
+      "file": "gail_game2-1-easy_1602.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 18,
+      "sha256": "8fc523e16148f6f6df7697e421e03c5a88b36b8161da9a58127c5ab3a6b5d3b0"
+    },
+    {
+      "method": "gail",
+      "game": "game2-1-easy",
+      "seed": 1603,
+      "file": "gail_game2-1-easy_1603.jsonl.gz",
+      "steps": 1562,
+      "actual_escape": true,
+      "final_key_steps": 22,
+      "sha256": "45a89ced48cb2752298053501e745eb93f54bc31d9a88a4136d0ce6563900b79"
+    },
+    {
+      "method": "gail",
+      "game": "game2-1-easy",
+      "seed": 1604,
+      "file": "gail_game2-1-easy_1604.jsonl.gz",
+      "steps": 814,
+      "actual_escape": true,
+      "final_key_steps": 22,
+      "sha256": "14bd7c20c1de99ef3a47c9f1fc886cea43c560ee895682bc0cddc1ae354f0bc3"
+    },
+    {
+      "method": "gail",
+      "game": "game3-2-easy",
+      "seed": 1601,
+      "file": "gail_game3-2-easy_1601.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 16,
+      "sha256": "4ed0bc188e56b682b68a36fd89d639f24c4c3b8db445c86c7b96145c88240175"
+    },
+    {
+      "method": "gail",
+      "game": "game3-2-easy",
+      "seed": 1602,
+      "file": "gail_game3-2-easy_1602.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 10,
+      "sha256": "dd91c90c7771affe06a449c6621f2be5760e3590aabe0b6685d6af18b49b4245"
+    },
+    {
+      "method": "gail",
+      "game": "game3-2-easy",
+      "seed": 1603,
+      "file": "gail_game3-2-easy_1603.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 10,
+      "sha256": "bf62ed7f4caa800eda793a7da4321a89b0b8463f2d386ce83e8b2ccf22fca688"
+    },
+    {
+      "method": "gail",
+      "game": "game3-2-easy",
+      "seed": 1604,
+      "file": "gail_game3-2-easy_1604.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 16,
+      "sha256": "d68211ade3b93d53746a065d1f4ff90a39943bbaf53adb6c5ad7e0a753783f0e"
+    },
+    {
+      "method": "ppo",
+      "game": "game1-1-easy",
+      "seed": 1601,
+      "file": "ppo_game1-1-easy_1601.jsonl.gz",
+      "steps": 1490,
+      "actual_escape": true,
+      "final_key_steps": 24,
+      "sha256": "e61e4a18498d2f481e0bf5e5ed7561f044822eaa4a1b4000fddcafcdfa441abf"
+    },
+    {
+      "method": "ppo",
+      "game": "game1-1-easy",
+      "seed": 1602,
+      "file": "ppo_game1-1-easy_1602.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 22,
+      "sha256": "1c83f301e074bedc3ac1dd691520b310124354aa8a377a2bae202920a2a594e9"
+    },
+    {
+      "method": "ppo",
+      "game": "game1-1-easy",
+      "seed": 1603,
+      "file": "ppo_game1-1-easy_1603.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 22,
+      "sha256": "3c8466248fbe4f7f72216624cfbe8717c5b08843e7eafc35bb4cdbf607f277aa"
+    },
+    {
+      "method": "ppo",
+      "game": "game1-1-easy",
+      "seed": 1604,
+      "file": "ppo_game1-1-easy_1604.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 15,
+      "sha256": "8a9cf77936c068ae875db1d80f4398b3bd8e07a28445a8b5ea4e96a52f6b667f"
+    },
+    {
+      "method": "ppo",
+      "game": "game2-1-easy",
+      "seed": 1601,
+      "file": "ppo_game2-1-easy_1601.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 21,
+      "sha256": "fc3d9d0dfcdd8a49a2e79e4e2618afacd533e2fdc172a2e230829989be25a6a0"
+    },
+    {
+      "method": "ppo",
+      "game": "game2-1-easy",
+      "seed": 1602,
+      "file": "ppo_game2-1-easy_1602.jsonl.gz",
+      "steps": 1424,
+      "actual_escape": true,
+      "final_key_steps": 22,
+      "sha256": "5edd198c69fe495d825e71b3e05c36ea61b6830aead2997c3995e5569fdf21d9"
+    },
+    {
+      "method": "ppo",
+      "game": "game2-1-easy",
+      "seed": 1603,
+      "file": "ppo_game2-1-easy_1603.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 18,
+      "sha256": "6a3bcfd0898be89db77838b5d957be4e5e71bf0abf254c78a362974913b5554f"
+    },
+    {
+      "method": "ppo",
+      "game": "game2-1-easy",
+      "seed": 1604,
+      "file": "ppo_game2-1-easy_1604.jsonl.gz",
+      "steps": 1875,
+      "actual_escape": true,
+      "final_key_steps": 22,
+      "sha256": "2001fd1efa5c894f645945d8327c475e6dc4b28089af1d605e44174c66585cfe"
+    },
+    {
+      "method": "ppo",
+      "game": "game3-2-easy",
+      "seed": 1601,
+      "file": "ppo_game3-2-easy_1601.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 11,
+      "sha256": "ec54ebe718fe379549350999d6e075944aa2608b1f76687e44ebaf0a1de5803e"
+    },
+    {
+      "method": "ppo",
+      "game": "game3-2-easy",
+      "seed": 1602,
+      "file": "ppo_game3-2-easy_1602.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 9,
+      "sha256": "73c94b0ec6b17fa3192a0530ec08685c7712f2181f917f51726f9860f79a3b0e"
+    },
+    {
+      "method": "ppo",
+      "game": "game3-2-easy",
+      "seed": 1603,
+      "file": "ppo_game3-2-easy_1603.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 12,
+      "sha256": "2597bb09dc84527bad0a98b54ccecd2be61a229c0d8cc22622b1933212898cc6"
+    },
+    {
+      "method": "ppo",
+      "game": "game3-2-easy",
+      "seed": 1604,
+      "file": "ppo_game3-2-easy_1604.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 13,
+      "sha256": "734b86ef217c801d0920283f10efd33b18317e71290209dce864e1c5570c5da9"
+    },
+    {
+      "method": "sft",
+      "game": "game1-1-easy",
+      "seed": 1601,
+      "file": "sft_game1-1-easy_1601.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 22,
+      "sha256": "ff4c293da7901e6fd483387b22b788cfaeb1530da000520ff2993e30d41bf19a"
+    },
+    {
+      "method": "sft",
+      "game": "game1-1-easy",
+      "seed": 1602,
+      "file": "sft_game1-1-easy_1602.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 22,
+      "sha256": "5eef04a342cf099ffec91336553d7a03ffda8a9ba10a60d93c4ef2ee2106ba6d"
+    },
+    {
+      "method": "sft",
+      "game": "game1-1-easy",
+      "seed": 1603,
+      "file": "sft_game1-1-easy_1603.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 19,
+      "sha256": "7815dcf75e38d4619fe34d166789ff0a96e2d05bc6a9a63561adef20fe6dd2eb"
+    },
+    {
+      "method": "sft",
+      "game": "game1-1-easy",
+      "seed": 1604,
+      "file": "sft_game1-1-easy_1604.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 15,
+      "sha256": "7410cbe0f4fd754bbb0d7a1d16d274574e58964845538629faf67061e84550f9"
+    },
+    {
+      "method": "sft",
+      "game": "game2-1-easy",
+      "seed": 1601,
+      "file": "sft_game2-1-easy_1601.jsonl.gz",
+      "steps": 1351,
+      "actual_escape": true,
+      "final_key_steps": 22,
+      "sha256": "bd5ed4d9ed5b94df391a9d1f7f4f5b136e7dab2588b3cfe32d2acc6435d14ded"
+    },
+    {
+      "method": "sft",
+      "game": "game2-1-easy",
+      "seed": 1602,
+      "file": "sft_game2-1-easy_1602.jsonl.gz",
+      "steps": 1359,
+      "actual_escape": true,
+      "final_key_steps": 22,
+      "sha256": "d99e3d6ee9bf3a3705706bd9214024fabe05bd83411c38f1e81ad81e1b983194"
+    },
+    {
+      "method": "sft",
+      "game": "game2-1-easy",
+      "seed": 1603,
+      "file": "sft_game2-1-easy_1603.jsonl.gz",
+      "steps": 1223,
+      "actual_escape": true,
+      "final_key_steps": 22,
+      "sha256": "187c5992b24cebce1dd373e47a76fd09baed4b95abfe03fe1b5a561fb1d3e7af"
+    },
+    {
+      "method": "sft",
+      "game": "game2-1-easy",
+      "seed": 1604,
+      "file": "sft_game2-1-easy_1604.jsonl.gz",
+      "steps": 1284,
+      "actual_escape": true,
+      "final_key_steps": 22,
+      "sha256": "e876430a26e4570a53196f1d4b5c45b70ed02bbe966174224f7ce1a6854810a0"
+    },
+    {
+      "method": "sft",
+      "game": "game3-2-easy",
+      "seed": 1601,
+      "file": "sft_game3-2-easy_1601.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 16,
+      "sha256": "835b10b10a4da11c0554333b3870069b277259bb43b01c0a17295a6250d9f715"
+    },
+    {
+      "method": "sft",
+      "game": "game3-2-easy",
+      "seed": 1602,
+      "file": "sft_game3-2-easy_1602.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 10,
+      "sha256": "0fdaf69276b822d3e0aaaaa94c73f56e08878375e6b70e268e1dce459b04cc9b"
+    },
+    {
+      "method": "sft",
+      "game": "game3-2-easy",
+      "seed": 1603,
+      "file": "sft_game3-2-easy_1603.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 15,
+      "sha256": "f591dfc3eca22f49c9a193e604195a1f7ee579bf7f502c1174e1fd99165a25b2"
+    },
+    {
+      "method": "sft",
+      "game": "game3-2-easy",
+      "seed": 1604,
+      "file": "sft_game3-2-easy_1604.jsonl.gz",
+      "steps": 2048,
+      "actual_escape": false,
+      "final_key_steps": 16,
+      "sha256": "14cb6ef1fc516d8da41cbc3505368374c2275075089100aa5cfa3af431028eea"
+    }
+  ]
+}

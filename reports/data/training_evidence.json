@@ -1,0 +1,184 @@
+{
+  "SFT": {
+    "run": "expert_sft/20261203_171745_ace61750",
+    "config": {
+      "protocol": "escape_expert_bc_v1",
+      "data": "/mnt/nas/jaehyun/RL_Project/logs/expert_demonstrations/train_corrections_20261203_v2/sft.jsonl",
+      "data_sha256": "fb5843a47f3913b4901be138184dfe6678cf591c6adeae06bea2eca384474695",
+      "samples": 523,
+      "epochs": 1,
+      "learning_rate": 1e-05,
+      "lora_rank": 8,
+      "accumulation": 8,
+      "seed": 3701,
+      "dtype": "float32",
+      "objective": "행동별 평균 response-only NLL; prompt loss=0; Plan+Action+EOS",
+      "original_base": "/home/jaehyun/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "train_games": [
+        "game1-1-easy",
+        "game2-1-easy"
+      ],
+      "test_used": false,
+      "prompt_changed": false,
+      "ppo_updates": 0
+    },
+    "summary": {
+      "reason": "completed",
+      "updates": 66,
+      "samples_consumed": 523,
+      "samples_total": 523,
+      "checkpoint": "/mnt/nas/jaehyun/RL_Project/logs/qwen35_9b/expert_sft/20261203_171745_ace61750/checkpoint_0066",
+      "lora_b_abs_sum": 1017.1589081436396,
+      "initial_training_monitor": {
+        "sample_ids": [
+          "game1-1-easy_expert_A:0",
+          "game1-1-easy_expert_B:63",
+          "game2-1-easy_expert_B:48",
+          "game1-1-easy_2702:904:135"
+        ],
+        "nll": [
+          1.85740065574646,
+          0.4895569980144501,
+          2.2433149814605713,
+          2.0379626750946045
+        ],
+        "mean_nll": 1.6570588275790215,
+        "scope": "학습 표본의 teacher-forcing loss 확인이며 별도 평가 성능이 아님"
+      },
+      "final_training_monitor": {
+        "sample_ids": [
+          "game1-1-easy_expert_A:0",
+          "game1-1-easy_expert_B:63",
+          "game2-1-easy_expert_B:48",
+          "game1-1-easy_2702:904:135"
+        ],
+        "nll": [
+          1.3335875272750854,
+          0.10312681645154953,
+          1.578423261642456,
+          1.0197722911834717
+        ],
+        "mean_nll": 1.0087274741381407,
+        "scope": "학습 표본의 teacher-forcing loss 확인이며 별도 평가 성능이 아님"
+      },
+      "escape_ability_evaluated": false
+    }
+  },
+  "PPO": {
+    "run": "ppo_potential_multienv/20261202_212515_38b518a6",
+    "config": {
+      "check": false,
+      "smoke": false,
+      "resume": null,
+      "updates": 64,
+      "rounds": 32,
+      "train_seeds": [
+        2701,
+        2702,
+        2703,
+        2704
+      ],
+      "seed": 2718,
+      "episode_turns": 2048,
+      "lora_rank": 8,
+      "learning_rate": 1e-06,
+      "value_learning_rate": 0.0001,
+      "gamma": 0.9998,
+      "gae_lambda": 0.95,
+      "kl_coef": 0.02,
+      "target_kl": 0.02,
+      "clip": 0.2,
+      "value_clip": 0.2,
+      "value_coef": 0.5,
+      "max_grad_norm": 1.0,
+      "ppo_epochs": 1,
+      "minibatch_turns": 4,
+      "soft_minutes": 2865.0,
+      "hard_minutes": 2875.0,
+      "log_dir": "/mnt/nas/jaehyun/RL_Project/logs/qwen35_9b/ppo_potential_multienv",
+      "compute_dtype": "float32",
+      "max_batch_size": 8,
+      "potential_scale": 5.0,
+      "step_cost": 0.001,
+      "repeat_cost": 0.001,
+      "diagnostic": true,
+      "single_trajectory": false,
+      "game": "game1-1-easy"
+    },
+    "summary": {
+      "reason": "completed",
+      "completed_updates": 64,
+      "total_train_turns": 16384,
+      "pending_samples": 0,
+      "latest_checkpoint": "/mnt/nas/jaehyun/RL_Project/logs/qwen35_9b/ppo_potential_multienv/20261202_212515_38b518a6/checkpoints/update_0064_collect_672214c4",
+      "safe_boundary": true,
+      "elapsed_seconds": 89170.89878062205,
+      "train_games": [
+        "game1-1-easy",
+        "game2-1-easy"
+      ],
+      "test_game_used": false
+    }
+  },
+  "SFT+GAIL-PPO": {
+    "run": "sft_gail_ppo_resume/20261206_060043_1518f533",
+    "config": {
+      "check": false,
+      "smoke": false,
+      "resume": null,
+      "updates": 61,
+      "rounds": 32,
+      "train_seeds": [
+        2701,
+        2702,
+        2703,
+        2704
+      ],
+      "seed": 2718,
+      "episode_turns": 2048,
+      "lora_rank": 8,
+      "learning_rate": 1e-06,
+      "value_learning_rate": 0.0001,
+      "gamma": 0.9998,
+      "gae_lambda": 0.95,
+      "kl_coef": 0.02,
+      "target_kl": 0.02,
+      "clip": 0.2,
+      "value_clip": 0.2,
+      "value_coef": 0.5,
+      "max_grad_norm": 1.0,
+      "ppo_epochs": 1,
+      "minibatch_turns": 4,
+      "soft_minutes": 2865.0,
+      "hard_minutes": 2875.0,
+      "log_dir": "/mnt/nas/jaehyun/RL_Project/logs/qwen35_9b/sft_gail_ppo_resume",
+      "compute_dtype": "float32",
+      "max_batch_size": 8,
+      "potential_scale": 5.0,
+      "step_cost": 0.001,
+      "repeat_cost": 0.001,
+      "diagnostic": true,
+      "single_trajectory": false,
+      "game": "game1-1-easy",
+      "sft_checkpoint": "/mnt/nas/jaehyun/RL_Project/logs/qwen35_9b/expert_sft/20261203_171745_ace61750/checkpoint_0066",
+      "expert_root": "/mnt/nas/jaehyun/RL_Project/logs/expert_demonstrations/20261203_151905",
+      "discriminator_steps": 32,
+      "discriminator_lr": 0.001,
+      "gail_scale": 0.1
+    },
+    "summary": {
+      "reason": "completed",
+      "completed_updates": 64,
+      "total_train_turns": 16384,
+      "pending_samples": 0,
+      "latest_checkpoint": "/mnt/nas/jaehyun/RL_Project/logs/qwen35_9b/sft_gail_ppo_resume/20261206_060043_1518f533/checkpoints/update_0064_collect_e356c45f",
+      "safe_boundary": true,
+      "elapsed_seconds": 82795.12539879698,
+      "train_games": [
+        "game1-1-easy",
+        "game2-1-easy"
+      ],
+      "test_game_used": false
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "method": "paired t interval, df=3, two-sided 95%; evaluation seed variability only",
+  "assumptions": "approximate normality of paired differences; n=4, exploratory, not independent retraining uncertainty",
+  "results": [
+    {
+      "game": "game1-1-easy",
+      "seed_differences_pp": [
+        -5.0,
+        -12.5,
+        -2.5,
+        27.5
+      ],
+      "mean": 1.875,
+      "sample_sd": 17.603858478564675,
+      "n": 4,
+      "ci95_low": -26.136667186927596,
+      "ci95_high": 29.886667186927596
+    },
+    {
+      "game": "game2-1-easy",
+      "seed_differences_pp": [
+        -2.2222222222222285,
+        -15.555555555555557,
+        -2.2222222222222285,
+        0.0
+      ],
+      "mean": -5.0000000000000036,
+      "sample_sd": 7.114582486036498,
+      "n": 4,
+      "ci95_low": -16.32088837316349,
+      "ci95_high": 6.320888373163486
+    },
+    {
+      "game": "game3-2-easy",
+      "seed_differences_pp": [
+        0.0,
+        0.0,
+        -20.83333333333333,
+        0.0
+      ],
+      "mean": -5.208333333333332,
+      "sample_sd": 10.416666666666664,
+      "n": 4,
+      "ci95_low": -21.783574506688865,
+      "ci95_high": 11.3669078400222
+    }
+  ]
+}

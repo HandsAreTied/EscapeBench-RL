@@ -1,0 +1,88 @@
+{
+  "Baseline": {
+    "run": "/mnt/nas/jaehyun/RL_Project/logs/qwen35_9b/batch_scenarios_baseline/20261129_234215_c603cbd0",
+    "event_counts": {
+      "start": 1,
+      "gpu_smoke": 2,
+      "model_ready": 1,
+      "step": 22198,
+      "batch": 2354,
+      "end": 1
+    },
+    "events_sha256": "c58a7473bdbbfa397fe09537490a76bab6695664f3957dd89d0ea2d1512e93f2",
+    "manifest_sha256": "a98be83ca052dc6fcf3ee92e5a307950bae03a6953255112eb95c7561760c0c7",
+    "summary_sha256": "3b4da174033fcc4961d828f5d2e341a89450260139d1098e6252ba5fafd4b094",
+    "validation": "passed"
+  },
+  "PPO": {
+    "run": "/mnt/nas/jaehyun/RL_Project/logs/qwen35_9b/ppo_potential_eval/20261204_105943_9c23799d",
+    "event_counts": {
+      "start": 1,
+      "gpu_smoke": 2,
+      "step": 23221,
+      "end": 1
+    },
+    "events_sha256": "c9c24d26f189a8b3788f706115082aecd082c2263c1569174376494291499f85",
+    "manifest_sha256": "d0a89250657cfb5d42759b112e3796bb2ccd722353b343092313d22277b02681",
+    "summary_sha256": "5e9bc1e054351c10528544c2c58b31e00a506de48c9eb936be2260ce791612f5",
+    "validation": "passed"
+  },
+  "SFT": {
+    "run": "/mnt/nas/jaehyun/RL_Project/logs/qwen35_9b/expert_sft_eval/20261204_111900_d777c382",
+    "event_counts": {
+      "start": 1,
+      "gpu_smoke": 2,
+      "step": 21601,
+      "end": 1
+    },
+    "events_sha256": "254d5bcb7fa977e4e1dd0b4e85020f7a2156895dcb6ae1280c0b29a08e9b1c98",
+    "manifest_sha256": "2dec68771e1e279504c57bbdc35985401e6227a240bbab3cafe2e0e52a28de91",
+    "summary_sha256": "2e97a221d3a98989f635532bec053ce80870c36d78eadee2138c83e9a6678375",
+    "validation": "passed"
+  },
+  "analyzer_sha256": "f8d2d9f537f598d2112610932278426704b12aa367ed2a936bc62fbf52e54937",
+  "yaml_sha256": {
+    "game1-1-easy": "f4fc2fe67a0ea29a951203507ceb5d0c047305aedbc0393f6fcf8c7dc5b99c1b",
+    "game2-1-easy": "c24f05470b6f7268491abbc24fe3a089c9cc1a23d4bddc1c31fd48326ec8a475",
+    "game3-2-easy": "f216145ba9d8cb602eb70cd869287a31183130c56b9fe4f7ef709022b1a807e7"
+  },
+  "totals": {
+    "game1-1-easy": [
+      24,
+      16
+    ],
+    "game2-1-easy": [
+      22,
+      23
+    ],
+    "game3-2-easy": [
+      28,
+      20
+    ]
+  },
+  "validated_trajectories": 48,
+  "validated_actions": 89109,
+  "independent_denominator_check": "original count_gobal AST: passed for all 3 YAMLs",
+  "interval_accounting_check": "all 36 key/tool delta sums and terminal tails passed",
+  "cpu_boundary_tests": 6,
+  "source_artifacts": {
+    "analyze_escape_policy_metrics.py": "f8d2d9f537f598d2112610932278426704b12aa367ed2a936bc62fbf52e54937",
+    "analyze_escape_policy_metrics.py.lock": "9b4e434674b90a43fc127a423da8f65affd20c38313ae61724a62529ee49a42c",
+    "test_escape_policy_metrics.py": "10f83b412c543bcafc46e55922ce97a38297382bc9e63075768d8454b18d9d0d"
+  },
+  "SFT+GAIL-PPO": {
+    "run": "/mnt/nas/jaehyun/RL_Project/logs/qwen35_9b/sft_gail_ppo_eval/20261207_184531_f504b264",
+    "event_counts": {
+      "start": 1,
+      "gpu_smoke": 2,
+      "step": 22089,
+      "end": 1
+    },
+    "events_sha256": "9246f8f038298a089a8368d43cdb462a6e9eb2f4b2a1835a63004507f26d09e4",
+    "manifest_sha256": "dc99af01b757c258f969c414c6f3bfe9bd57094146002202a3ecfd5e9d157489",
+    "summary_sha256": "a78d1732e2549acf4cebb991dffcab669d621cefcf7889cd31718590762e79f0",
+    "validation": "passed"
+  },
+  "gail_condition_comparison": "games, seeds, turns, settings, instructions, model, revision equal to Baseline",
+  "gail_update_script_sha256": "e30c5bf374e64ab1b5aae74032d9ccda943d8db7d98843441efea360fb7381f3"
+}

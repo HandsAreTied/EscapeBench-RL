@@ -1,0 +1,345 @@
+{
+  "checked": "environment observations, engine feedback, scenes, progress, tool counts, actual escape",
+  "memo_and_format_feedback": "shown from recording; engine state unchanged",
+  "model_loaded": false,
+  "results": [
+    {
+      "method": "baseline",
+      "game": "game1-1-easy",
+      "seed": 1601,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "baseline",
+      "game": "game1-1-easy",
+      "seed": 1602,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "baseline",
+      "game": "game1-1-easy",
+      "seed": 1603,
+      "steps": 1418,
+      "passed": true
+    },
+    {
+      "method": "baseline",
+      "game": "game1-1-easy",
+      "seed": 1604,
+      "steps": 1674,
+      "passed": true
+    },
+    {
+      "method": "baseline",
+      "game": "game2-1-easy",
+      "seed": 1601,
+      "steps": 1701,
+      "passed": true
+    },
+    {
+      "method": "baseline",
+      "game": "game2-1-easy",
+      "seed": 1602,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "baseline",
+      "game": "game2-1-easy",
+      "seed": 1603,
+      "steps": 1584,
+      "passed": true
+    },
+    {
+      "method": "baseline",
+      "game": "game2-1-easy",
+      "seed": 1604,
+      "steps": 1485,
+      "passed": true
+    },
+    {
+      "method": "baseline",
+      "game": "game3-2-easy",
+      "seed": 1601,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "baseline",
+      "game": "game3-2-easy",
+      "seed": 1602,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "baseline",
+      "game": "game3-2-easy",
+      "seed": 1603,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "baseline",
+      "game": "game3-2-easy",
+      "seed": 1604,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "gail",
+      "game": "game1-1-easy",
+      "seed": 1601,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "gail",
+      "game": "game1-1-easy",
+      "seed": 1602,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "gail",
+      "game": "game1-1-easy",
+      "seed": 1603,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "gail",
+      "game": "game1-1-easy",
+      "seed": 1604,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "gail",
+      "game": "game2-1-easy",
+      "seed": 1601,
+      "steps": 1281,
+      "passed": true
+    },
+    {
+      "method": "gail",
+      "game": "game2-1-easy",
+      "seed": 1602,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "gail",
+      "game": "game2-1-easy",
+      "seed": 1603,
+      "steps": 1562,
+      "passed": true
+    },
+    {
+      "method": "gail",
+      "game": "game2-1-easy",
+      "seed": 1604,
+      "steps": 814,
+      "passed": true
+    },
+    {
+      "method": "gail",
+      "game": "game3-2-easy",
+      "seed": 1601,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "gail",
+      "game": "game3-2-easy",
+      "seed": 1602,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "gail",
+      "game": "game3-2-easy",
+      "seed": 1603,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "gail",
+      "game": "game3-2-easy",
+      "seed": 1604,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "ppo",
+      "game": "game1-1-easy",
+      "seed": 1601,
+      "steps": 1490,
+      "passed": true
+    },
+    {
+      "method": "ppo",
+      "game": "game1-1-easy",
+      "seed": 1602,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "ppo",
+      "game": "game1-1-easy",
+      "seed": 1603,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "ppo",
+      "game": "game1-1-easy",
+      "seed": 1604,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "ppo",
+      "game": "game2-1-easy",
+      "seed": 1601,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "ppo",
+      "game": "game2-1-easy",
+      "seed": 1602,
+      "steps": 1424,
+      "passed": true
+    },
+    {
+      "method": "ppo",
+      "game": "game2-1-easy",
+      "seed": 1603,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "ppo",
+      "game": "game2-1-easy",
+      "seed": 1604,
+      "steps": 1875,
+      "passed": true
+    },
+    {
+      "method": "ppo",
+      "game": "game3-2-easy",
+      "seed": 1601,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "ppo",
+      "game": "game3-2-easy",
+      "seed": 1602,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "ppo",
+      "game": "game3-2-easy",
+      "seed": 1603,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "ppo",
+      "game": "game3-2-easy",
+      "seed": 1604,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "sft",
+      "game": "game1-1-easy",
+      "seed": 1601,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "sft",
+      "game": "game1-1-easy",
+      "seed": 1602,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "sft",
+      "game": "game1-1-easy",
+      "seed": 1603,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "sft",
+      "game": "game1-1-easy",
+      "seed": 1604,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "sft",
+      "game": "game2-1-easy",
+      "seed": 1601,
+      "steps": 1351,
+      "passed": true
+    },
+    {
+      "method": "sft",
+      "game": "game2-1-easy",
+      "seed": 1602,
+      "steps": 1359,
+      "passed": true
+    },
+    {
+      "method": "sft",
+      "game": "game2-1-easy",
+      "seed": 1603,
+      "steps": 1223,
+      "passed": true
+    },
+    {
+      "method": "sft",
+      "game": "game2-1-easy",
+      "seed": 1604,
+      "steps": 1284,
+      "passed": true
+    },
+    {
+      "method": "sft",
+      "game": "game3-2-easy",
+      "seed": 1601,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "sft",
+      "game": "game3-2-easy",
+      "seed": 1602,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "sft",
+      "game": "game3-2-easy",
+      "seed": 1603,
+      "steps": 2048,
+      "passed": true
+    },
+    {
+      "method": "sft",
+      "game": "game3-2-easy",
+      "seed": 1604,
+      "steps": 2048,
+      "passed": true
+    }
+  ],
+  "manifest_sha256": "331be32f02cff11aac1d2c700ad45f03353823538931b2ba41977b384ea3ba3f",
+  "replay_script_sha256": "d6bfb8e094d6052b316272406ee0c383d809957e33d45f939a5a6cc831b62c94"
+}

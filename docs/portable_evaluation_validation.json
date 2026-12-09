@@ -1,0 +1,1180 @@
+{
+  "archive_isolation": {
+    "work": "/tmp/escape_external_vqfa7426",
+    "policies": [
+      {
+        "method": "baseline",
+        "passed": true,
+        "model_weights_loaded": false
+      },
+      {
+        "method": "ppo",
+        "passed": true,
+        "model_weights_loaded": false
+      },
+      {
+        "method": "sft",
+        "passed": true,
+        "model_weights_loaded": false
+      },
+      {
+        "method": "sft_gail_ppo",
+        "passed": true,
+        "model_weights_loaded": false
+      }
+    ],
+    "blocked": [
+      "original project files except installed libraries",
+      "submission source path",
+      "all NAS paths"
+    ],
+    "base_model_explicit": true
+  },
+  "date_kst": "2026-12-09",
+  "cpu_tests": 9,
+  "nested_existing_environment_tests": 8,
+  "cpu_log_sha256": "e4ce46f853ad2eb51a3c02367874a663290703de0ce33c2a607f59aa103450c3",
+  "historical_reads_blocked": true,
+  "prompt_fixture_count": 12,
+  "prompt_bytes_equal": true,
+  "prompt_fixture_sha256": "9f9064513b7f50a315ebcd67ac187eba558628e5b0fd4023d5cf72f1a267a598",
+  "gpu_job": 3694,
+  "gpu_job_state": "COMPLETED",
+  "gpu_exit_code": "0:0",
+  "gpu_elapsed_seconds": 80,
+  "gpu": "RTX PRO 6000 96GB",
+  "gpu_runs": [
+    {
+      "method": "Baseline",
+      "run": "/home/jaehyun/escape_eval_validation/gpu_3694/baseline/20261208_182113_48b8082a",
+      "summary_sha256": "ec2cc92dda0b39f3efc7287b8a77ffd57b1019517f94543ad962239c5915af26",
+      "events_sha256": "f067695231a19f9e5989cc36b4202836ea0d7a3117ba0d009f770e417f2b2c82",
+      "reason": "completed",
+      "actions": 6,
+      "training_updates": 0,
+      "adapter_audit": null,
+      "base_loading_audit": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "gpu_smoke": [
+        {
+          "event": "gpu_smoke",
+          "timestamp_kst": "2026-12-09T03:21:20.738118+09:00",
+          "thinking": false,
+          "games": [
+            "game1-1-easy",
+            "game2-1-easy",
+            "game3-2-easy"
+          ],
+          "passed": true,
+          "metrics": [
+            {
+              "input_tokens": 686,
+              "checked_positions": 12,
+              "batch_tokens": [
+                19860,
+                25,
+                42594,
+                279,
+                19919,
+                21245,
+                364,
+                41260,
+                466,
+                7141,
+                310,
+                11290
+              ],
+              "single_tokens": [
+                19860,
+                25,
+                42594,
+                279,
+                19919,
+                21245,
+                364,
+                41260,
+                466,
+                7141,
+                310,
+                11290
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 1.2633449841814581e-11,
+              "max_probability_delta": 1.564621925354004e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 538,
+              "checked_positions": 12,
+              "batch_tokens": [
+                19860,
+                25,
+                4310,
+                279,
+                6321,
+                310,
+                1423,
+                279,
+                1328,
+                3602,
+                321,
+                3166
+              ],
+              "single_tokens": [
+                19860,
+                25,
+                4310,
+                279,
+                6321,
+                310,
+                1423,
+                279,
+                1328,
+                3602,
+                321,
+                3166
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 2.1600499167107046e-11,
+              "max_probability_delta": 2.5033950805664062e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 647,
+              "checked_positions": 12,
+              "batch_tokens": [
+                19860,
+                25,
+                42594,
+                279,
+                2956,
+                310,
+                1423,
+                41260,
+                466,
+                7141,
+                4221,
+                364
+              ],
+              "single_tokens": [
+                19860,
+                25,
+                42594,
+                279,
+                2956,
+                310,
+                1423,
+                41260,
+                466,
+                7141,
+                4221,
+                364
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 1.7109869077103212e-11,
+              "max_probability_delta": 2.384185791015625e-06,
+              "passed": true
+            }
+          ],
+          "device_used_fraction": 0.4758911052397843,
+          "device_used_bytes": 48527310848,
+          "total_bytes": 101971460096,
+          "peak_allocated_bytes": 37849469952,
+          "peak_reserved_bytes": 47833939968,
+          "allocated_bytes": 36530493440,
+          "reserved_bytes": 47833939968
+        },
+        {
+          "event": "gpu_smoke",
+          "timestamp_kst": "2026-12-09T03:21:23.622689+09:00",
+          "thinking": true,
+          "games": [
+            "game1-1-easy",
+            "game2-1-easy",
+            "game3-2-easy"
+          ],
+          "passed": true,
+          "metrics": [
+            {
+              "input_tokens": 739,
+              "checked_positions": 12,
+              "batch_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "single_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 8.533618256478803e-12,
+              "max_probability_delta": 1.5497207641601562e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 591,
+              "checked_positions": 12,
+              "batch_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "single_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 5.4797055781818926e-11,
+              "max_probability_delta": 4.470348358154297e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 701,
+              "checked_positions": 12,
+              "batch_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "single_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 1.716671249596402e-11,
+              "max_probability_delta": 2.86102294921875e-06,
+              "passed": true
+            }
+          ],
+          "device_used_fraction": 0.47630242660323746,
+          "device_used_bytes": 48569253888,
+          "total_bytes": 101971460096,
+          "peak_allocated_bytes": 37849469952,
+          "peak_reserved_bytes": 47875883008,
+          "allocated_bytes": 36550941696,
+          "reserved_bytes": 47875883008
+        }
+      ]
+    },
+    {
+      "method": "PPO",
+      "run": "/home/jaehyun/escape_eval_validation/gpu_3694/ppo/20261208_182131_03a8d328",
+      "summary_sha256": "3eec6271cb097311a79e797aaf3b643d1d4290a4a223260496428e10868f65c0",
+      "events_sha256": "486ccb2b55617e92fdb21d8a285a383b0f7ba00f13220d061ac022248e88493e",
+      "reason": "completed",
+      "actions": 6,
+      "training_updates": 0,
+      "adapter_audit": {
+        "active_adapter": "default",
+        "tensor_count": 304,
+        "exact_tensors_match": true,
+        "loaded_adapters": [
+          "default"
+        ]
+      },
+      "base_loading_audit": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "gpu_smoke": [
+        {
+          "event": "gpu_smoke",
+          "timestamp_kst": "2026-12-09T03:21:40.129476+09:00",
+          "thinking": false,
+          "games": [
+            "game1-1-easy",
+            "game2-1-easy",
+            "game3-2-easy"
+          ],
+          "passed": true,
+          "metrics": [
+            {
+              "input_tokens": 686,
+              "checked_positions": 12,
+              "batch_tokens": [
+                19860,
+                25,
+                1326,
+                19382,
+                19919,
+                21245,
+                364,
+                41260,
+                466,
+                7141,
+                310,
+                11290
+              ],
+              "single_tokens": [
+                19860,
+                25,
+                1326,
+                19382,
+                19919,
+                21245,
+                364,
+                41260,
+                466,
+                7141,
+                310,
+                11290
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 1.1624479157035239e-11,
+              "max_probability_delta": 1.2814998626708984e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 538,
+              "checked_positions": 12,
+              "batch_tokens": [
+                19860,
+                25,
+                4310,
+                279,
+                6321,
+                310,
+                1423,
+                279,
+                1328,
+                3602,
+                321,
+                3166
+              ],
+              "single_tokens": [
+                19860,
+                25,
+                4310,
+                279,
+                6321,
+                310,
+                1423,
+                279,
+                1328,
+                3602,
+                321,
+                3166
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 4.260414243617561e-11,
+              "max_probability_delta": 2.4139881134033203e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 647,
+              "checked_positions": 12,
+              "batch_tokens": [
+                19860,
+                25,
+                42594,
+                279,
+                2956,
+                310,
+                1423,
+                41260,
+                466,
+                7141,
+                4221,
+                364
+              ],
+              "single_tokens": [
+                19860,
+                25,
+                42594,
+                279,
+                2956,
+                310,
+                1423,
+                41260,
+                466,
+                7141,
+                4221,
+                364
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 2.4062529746515793e-11,
+              "max_probability_delta": 2.1457672119140625e-06,
+              "passed": true
+            }
+          ],
+          "device_used_fraction": 0.4762407283987195,
+          "device_used_bytes": 48562962432,
+          "total_bytes": 101971460096,
+          "peak_allocated_bytes": 37849469952,
+          "peak_reserved_bytes": 47869591552,
+          "allocated_bytes": 36567558144,
+          "reserved_bytes": 47869591552
+        },
+        {
+          "event": "gpu_smoke",
+          "timestamp_kst": "2026-12-09T03:21:43.301443+09:00",
+          "thinking": true,
+          "games": [
+            "game1-1-easy",
+            "game2-1-easy",
+            "game3-2-easy"
+          ],
+          "passed": true,
+          "metrics": [
+            {
+              "input_tokens": 739,
+              "checked_positions": 12,
+              "batch_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "single_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 3.780087354243733e-12,
+              "max_probability_delta": 7.152557373046875e-07,
+              "passed": true
+            },
+            {
+              "input_tokens": 591,
+              "checked_positions": 12,
+              "batch_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "single_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 3.581135388230905e-12,
+              "max_probability_delta": 1.1920928955078125e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 701,
+              "checked_positions": 12,
+              "batch_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "single_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 4.503508677089485e-12,
+              "max_probability_delta": 1.0132789611816406e-06,
+              "passed": true
+            }
+          ],
+          "device_used_fraction": 0.4766520497621727,
+          "device_used_bytes": 48604905472,
+          "total_bytes": 101971460096,
+          "peak_allocated_bytes": 37849469952,
+          "peak_reserved_bytes": 47911534592,
+          "allocated_bytes": 36583308288,
+          "reserved_bytes": 47911534592
+        }
+      ]
+    },
+    {
+      "method": "SFT",
+      "run": "/home/jaehyun/escape_eval_validation/gpu_3694/sft/20261208_182152_eb9dcc9c",
+      "summary_sha256": "f3fda98d55861b3f0bc02696b01421a38c2de9fcb1347a500e1004539c1d151f",
+      "events_sha256": "f1e6e64517d90c72a76a8fdd211875bd2c189862ca3f918346a6570aa3537c13",
+      "reason": "completed",
+      "actions": 6,
+      "training_updates": 0,
+      "adapter_audit": {
+        "active_adapter": "default",
+        "tensor_count": 304,
+        "exact_tensors_match": true,
+        "loaded_adapters": [
+          "default"
+        ]
+      },
+      "base_loading_audit": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "gpu_smoke": [
+        {
+          "event": "gpu_smoke",
+          "timestamp_kst": "2026-12-09T03:22:00.421122+09:00",
+          "thinking": false,
+          "games": [
+            "game1-1-easy",
+            "game2-1-easy",
+            "game3-2-easy"
+          ],
+          "passed": true,
+          "metrics": [
+            {
+              "input_tokens": 686,
+              "checked_positions": 12,
+              "batch_tokens": [
+                19860,
+                25,
+                1326,
+                19382,
+                279,
+                19919,
+                21245,
+                310,
+                1423,
+                41260,
+                466,
+                7141
+              ],
+              "single_tokens": [
+                19860,
+                25,
+                1326,
+                19382,
+                279,
+                19919,
+                21245,
+                310,
+                1423,
+                41260,
+                466,
+                7141
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 9.78417347141658e-12,
+              "max_probability_delta": 1.6689300537109375e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 538,
+              "checked_positions": 12,
+              "batch_tokens": [
+                19860,
+                25,
+                4980,
+                279,
+                1746,
+                310,
+                3060,
+                279,
+                12092,
+                13,
+                198,
+                2432
+              ],
+              "single_tokens": [
+                19860,
+                25,
+                4980,
+                279,
+                1746,
+                310,
+                3060,
+                279,
+                12092,
+                13,
+                198,
+                2432
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 9.123368727159686e-12,
+              "max_probability_delta": 1.2516975402832031e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 647,
+              "checked_positions": 12,
+              "batch_tokens": [
+                19860,
+                25,
+                42594,
+                279,
+                32960,
+                2956,
+                539,
+                6992,
+                310,
+                279,
+                2047,
+                44350
+              ],
+              "single_tokens": [
+                19860,
+                25,
+                42594,
+                279,
+                32960,
+                2956,
+                539,
+                6992,
+                310,
+                279,
+                2047,
+                44350
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 3.430500328249764e-11,
+              "max_probability_delta": 2.562999725341797e-06,
+              "passed": true
+            }
+          ],
+          "device_used_fraction": 0.4762407283987195,
+          "device_used_bytes": 48562962432,
+          "total_bytes": 101971460096,
+          "peak_allocated_bytes": 37849469952,
+          "peak_reserved_bytes": 47869591552,
+          "allocated_bytes": 36567558144,
+          "reserved_bytes": 47869591552
+        },
+        {
+          "event": "gpu_smoke",
+          "timestamp_kst": "2026-12-09T03:22:03.608072+09:00",
+          "thinking": true,
+          "games": [
+            "game1-1-easy",
+            "game2-1-easy",
+            "game3-2-easy"
+          ],
+          "passed": true,
+          "metrics": [
+            {
+              "input_tokens": 739,
+              "checked_positions": 12,
+              "batch_tokens": [
+                760,
+                1156,
+                6587,
+                728,
+                310,
+                1432,
+                264,
+                1414,
+                5792,
+                2956,
+                12092,
+                1746
+              ],
+              "single_tokens": [
+                760,
+                1156,
+                6587,
+                728,
+                310,
+                1432,
+                264,
+                1414,
+                5792,
+                2956,
+                12092,
+                1746
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 2.2168933355715126e-11,
+              "max_probability_delta": 2.9802322387695312e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 591,
+              "checked_positions": 12,
+              "batch_tokens": [
+                760,
+                1156,
+                6587,
+                728,
+                310,
+                1432,
+                264,
+                1414,
+                5792,
+                2956,
+                12092,
+                1746
+              ],
+              "single_tokens": [
+                760,
+                1156,
+                6587,
+                728,
+                310,
+                1432,
+                264,
+                1414,
+                5792,
+                2956,
+                12092,
+                1746
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 4.388311936054379e-11,
+              "max_probability_delta": 4.559755325317383e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 701,
+              "checked_positions": 12,
+              "batch_tokens": [
+                760,
+                1156,
+                6587,
+                728,
+                310,
+                1432,
+                264,
+                1414,
+                5792,
+                2956,
+                12092,
+                1746
+              ],
+              "single_tokens": [
+                760,
+                1156,
+                6587,
+                728,
+                310,
+                1432,
+                264,
+                1414,
+                5792,
+                2956,
+                12092,
+                1746
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 8.913758620110457e-12,
+              "max_probability_delta": 7.003545761108398e-07,
+              "passed": true
+            }
+          ],
+          "device_used_fraction": 0.4766520497621727,
+          "device_used_bytes": 48604905472,
+          "total_bytes": 101971460096,
+          "peak_allocated_bytes": 37849469952,
+          "peak_reserved_bytes": 47911534592,
+          "allocated_bytes": 36583308288,
+          "reserved_bytes": 47911534592
+        }
+      ]
+    },
+    {
+      "method": "SFT+GAIL-PPO",
+      "run": "/home/jaehyun/escape_eval_validation/gpu_3694/sft_gail_ppo/20261208_182212_1869c3b1",
+      "summary_sha256": "da5bb5ff540d95ace4e759ca4d5517ad4dddf86611e54af7d6999cb1d33b4e71",
+      "events_sha256": "a3e02540d137f7b5a74100645fbf54b2a9e78727271143ac91db9071404b1fec",
+      "reason": "completed",
+      "actions": 6,
+      "training_updates": 0,
+      "adapter_audit": {
+        "active_adapter": "default",
+        "tensor_count": 304,
+        "exact_tensors_match": true,
+        "loaded_adapters": [
+          "default"
+        ]
+      },
+      "base_loading_audit": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "gpu_smoke": [
+        {
+          "event": "gpu_smoke",
+          "timestamp_kst": "2026-12-09T03:22:20.312673+09:00",
+          "thinking": false,
+          "games": [
+            "game1-1-easy",
+            "game2-1-easy",
+            "game3-2-easy"
+          ],
+          "passed": true,
+          "metrics": [
+            {
+              "input_tokens": 686,
+              "checked_positions": 12,
+              "batch_tokens": [
+                19860,
+                25,
+                42594,
+                279,
+                2956,
+                539,
+                6992,
+                310,
+                279,
+                17378,
+                2956,
+                321
+              ],
+              "single_tokens": [
+                19860,
+                25,
+                42594,
+                279,
+                2956,
+                539,
+                6992,
+                310,
+                279,
+                17378,
+                2956,
+                321
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 2.7426949600339867e-11,
+              "max_probability_delta": 3.516674041748047e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 538,
+              "checked_positions": 12,
+              "batch_tokens": [
+                19860,
+                25,
+                4980,
+                279,
+                1746,
+                310,
+                3060,
+                279,
+                12092,
+                8240,
+                13,
+                198
+              ],
+              "single_tokens": [
+                19860,
+                25,
+                4980,
+                279,
+                1746,
+                310,
+                3060,
+                279,
+                12092,
+                8240,
+                13,
+                198
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 6.411937647499144e-11,
+              "max_probability_delta": 2.5779008865356445e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 647,
+              "checked_positions": 12,
+              "batch_tokens": [
+                19860,
+                25,
+                42594,
+                279,
+                32960,
+                2956,
+                539,
+                6992,
+                310,
+                279,
+                2047,
+                44350
+              ],
+              "single_tokens": [
+                19860,
+                25,
+                42594,
+                279,
+                32960,
+                2956,
+                539,
+                6992,
+                310,
+                279,
+                2047,
+                44350
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 1.1965539670200087e-11,
+              "max_probability_delta": 2.3245811462402344e-06,
+              "passed": true
+            }
+          ],
+          "device_used_fraction": 0.4762407283987195,
+          "device_used_bytes": 48562962432,
+          "total_bytes": 101971460096,
+          "peak_allocated_bytes": 37849469952,
+          "peak_reserved_bytes": 47869591552,
+          "allocated_bytes": 36567558144,
+          "reserved_bytes": 47869591552
+        },
+        {
+          "event": "gpu_smoke",
+          "timestamp_kst": "2026-12-09T03:22:23.492410+09:00",
+          "thinking": true,
+          "games": [
+            "game1-1-easy",
+            "game2-1-easy",
+            "game3-2-easy"
+          ],
+          "passed": true,
+          "metrics": [
+            {
+              "input_tokens": 739,
+              "checked_positions": 12,
+              "batch_tokens": [
+                760,
+                1156,
+                6587,
+                728,
+                310,
+                1432,
+                264,
+                1414,
+                5792,
+                2956,
+                12092,
+                1746
+              ],
+              "single_tokens": [
+                760,
+                1156,
+                6587,
+                728,
+                310,
+                1432,
+                264,
+                1414,
+                5792,
+                2956,
+                12092,
+                1746
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 1.1709744285326451e-11,
+              "max_probability_delta": 2.384185791015625e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 591,
+              "checked_positions": 12,
+              "batch_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "single_tokens": [
+                90700,
+                8340,
+                25,
+                271,
+                16,
+                13,
+                220,
+                2972,
+                2014,
+                53983,
+                279,
+                5952
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 6.423306331271306e-12,
+              "max_probability_delta": 1.6093254089355469e-06,
+              "passed": true
+            },
+            {
+              "input_tokens": 701,
+              "checked_positions": 12,
+              "batch_tokens": [
+                760,
+                1156,
+                6587,
+                728,
+                310,
+                1432,
+                264,
+                1414,
+                5792,
+                2956,
+                12092,
+                1746
+              ],
+              "single_tokens": [
+                760,
+                1156,
+                6587,
+                728,
+                310,
+                1432,
+                264,
+                1414,
+                5792,
+                2956,
+                12092,
+                1746
+              ],
+              "exact_tokens": true,
+              "max_symmetric_kl": 2.3817392502678558e-11,
+              "max_probability_delta": 2.175569534301758e-06,
+              "passed": true
+            }
+          ],
+          "device_used_fraction": 0.4766520497621727,
+          "device_used_bytes": 48604905472,
+          "total_bytes": 101971460096,
+          "peak_allocated_bytes": 37849469952,
+          "peak_reserved_bytes": 47911534592,
+          "allocated_bytes": 36583308288,
+          "reserved_bytes": 47911534592
+        }
+      ]
+    }
+  ],
+  "full_48_evaluations_performed": false,
+  "base_weight_full_hash_verified": false,
+  "other_gpu_or_non_slurm_inference_tested": false,
+  "source_adapter_and_manifest_files_unchanged": 12,
+  "models_zip": {
+    "path": "/home/jaehyun/escape_models.zip",
+    "bytes": 100681134,
+    "sha256": "f52bab52781f17ad643718b430bc5d8ec40d7c65fd0ea58829999879dd9c8398"
+  },
+  "limitations": [
+    "Only 2 real environment actions per game per policy",
+    "ON mode GPU tested with synthetic hint inputs and 12 generated tokens",
+    "Escape, time-limit and interruption coverage uses CPU environment tests and mocks",
+    "No complete base model file hash verification"
+  ]
+}

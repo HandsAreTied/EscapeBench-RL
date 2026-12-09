@@ -1,0 +1,12 @@
+# Keep source and shell scripts consistent across checkout platforms.
+* text=auto eol=lf
+# Reports, fonts and packed trajectories are binary artifacts.
+*.pdf binary
+*.pptx binary
+*.ttf binary
+*.png binary
+*.gz binary
+# Matplotlib emits insignificant spaces in generated SVG path coordinates.
+*.svg -whitespace
+# Preserve the upstream license verbatim.
+reports/fonts/OFL.txt -whitespace
